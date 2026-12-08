@@ -17,7 +17,8 @@
       ],
       "uploaded": false,
       "video_id": null,
-      "publish_at": null
+      "publish_at": null,
+      "playlist": "PLWjdVtDelU5E"
     },
     {
       "file": "asmr_string.mp4",
@@ -34,7 +35,8 @@
       ],
       "uploaded": false,
       "video_id": null,
-      "publish_at": null
+      "publish_at": null,
+      "playlist": "PLWjdVtDelU5E"
     },
     {
       "file": "asmr_colors3.mp4",
@@ -51,7 +53,8 @@
       ],
       "uploaded": false,
       "video_id": null,
-      "publish_at": null
+      "publish_at": null,
+      "playlist": "PLEruTVKhdq3Q"
     },
     {
       "file": "ball_escape15.mp4",
@@ -69,7 +72,8 @@
       ],
       "uploaded": false,
       "video_id": null,
-      "publish_at": null
+      "publish_at": null,
+      "playlist": "PLEruTVKhdq3Q"
     },
     {
       "file": "asmr_quicksort.mp4",
@@ -87,7 +91,8 @@
       ],
       "uploaded": false,
       "video_id": null,
-      "publish_at": null
+      "publish_at": null,
+      "playlist": "PLWjdVtDelU5E"
     },
     {
       "file": "asmr_race4b.mp4",
@@ -105,7 +110,8 @@
       ],
       "uploaded": false,
       "video_id": null,
-      "publish_at": null
+      "publish_at": null,
+      "playlist": "PLEruTVKhdq3Q"
     },
     {
       "file": "asmr_galton1000.mp4",
@@ -123,7 +129,12 @@
       ],
       "uploaded": false,
       "video_id": null,
-      "publish_at": null
+      "publish_at": null,
+      "playlist": "PLWjdVtDelU5E"
     }
-  ]
+  ],
+  "playlists": {
+    "Ball Races & Battles": "PLEruTVKhdq3Q",
+    "Satisfying Sorting": "PLWjdVtDelU5E"
+  }
 }
