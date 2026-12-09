@@ -137,9 +137,9 @@
         "money history",
         "history documentary"
       ],
-      "uploaded": false,
-      "video_id": null,
-      "publish_at": null,
+      "uploaded": true,
+      "video_id": "BR7Fadnqt1c",
+      "publish_at": "2026-12-09 (posted public immediately)",
       "playlist": null,
       "type": "long",
       "thumbnail": "bubbles_thumbnail.png",
