@@ -275,5 +275,57 @@
     "posted": false
    }
   ]
+ },
+ "tiktok": {
+  "note": "Posted manually by the user; the daily routine sends the file and caption.",
+  "queue": [
+   {
+    "file": "asmr_race4b.mp4",
+    "caption": "Pick your color before they start 👇 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
+    "sent": true,
+    "sent_on": "2026-12-09"
+   },
+   {
+    "file": "asmr_sort.mp4",
+    "caption": "A computer sorting a rainbow, one beep per move 🌈 #satisfying #asmr #coding #sorting #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "reels/reel_bubbles_1929.mp4",
+    "caption": "In 1929 you could buy stocks with 10% down. Then the market fell 89% 📉 #history #stockmarket #1929 #money #learnontiktok #fyp",
+    "sent": false
+   },
+   {
+    "file": "asmr_colors3.mp4",
+    "caption": "Red, blue or green? Comment before it ends 👇 #satisfying #asmr #physics #colors #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "asmr_string.mp4",
+    "caption": "Every bounce draws a line 🎨 #satisfying #asmr #physics #art #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "ball_escape15.mp4",
+    "caption": "Can it escape all 15 rings? 😳 #satisfying #asmr #physics #ballescape #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "asmr_quicksort.mp4",
+    "caption": "Quicksort untangling a rainbow 🌈 #satisfying #asmr #coding #sorting #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "asmr_galton1000.mp4",
+    "caption": "1,000 random balls always make the same shape 🤯 #satisfying #asmr #physics #math #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "reels/reel_map_greenland.mp4",
+    "caption": "Greenland is 14x smaller than Africa. Maps lied to you 🌍 #maps #geography #mercator #learnontiktok #didyouknow #fyp",
+    "sent": false,
+    "requires_youtube": "map_lies.mp4"
+   }
+  ]
  }
 }
