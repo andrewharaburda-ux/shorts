@@ -68,7 +68,7 @@ def frame(t):
     else:
         w=ORDER[0]; k=s-FIN[w]
         put(c,text_img(f"{NAMES[w]} WINS!",FB,92,COLS[w]),W/2,430,0.7+0.3*eback(k/0.4),clamp(k/0.2))
-        if s>END+1.0: pill(c,"DID YOU PICK RIGHT?",W/2,1640,RED,WHITE,clamp((s-END-1.0)/0.3),42)
+        if s>END+1.0: pill(c,"DID YOU PICK RIGHT?",W/2,1060,RED,WHITE,clamp((s-END-1.0)/0.3),52); pill(c,"FOLLOW FOR THE NEXT RACE",W/2,1150,GOLD,(8,12,24),clamp((s-END-1.0)/0.3),44)
     return c.convert("RGB")
 au=Audio(DUR); au.pad([130.8,196,261.6,329.6],0,DUR,0.05)
 OCT=[0.5,1.0,0.75,1.5]

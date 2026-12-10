@@ -41,7 +41,7 @@ def frame(t):
     if t>=HOOK+SORT_T+SWEEP:
         k=t-HOOK-SORT_T-SWEEP
         put(c,text_img("SORTED.",FB,130,GOLD),W/2,440,0.7+0.3*eback(k/0.4),clamp(k/0.2))
-        if k>1.4: pill(c,"FOLLOW FOR MORE",W/2,1640,RED,WHITE,clamp((k-1.4)/0.3),42)
+        if k>1.4: pill(c,"FOLLOW FOR MORE",W/2,1400,RED,WHITE,clamp((k-1.4)/0.3),54)
     return c.convert("RGB")
 au=Audio(DUR); au.pad([130.8,196,261.6,329.6],0,DUR,0.04)
 def beep(t0,f,v,d=0.06):

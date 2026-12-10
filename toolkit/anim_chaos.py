@@ -45,7 +45,7 @@ def frame(t):
         put(c,text_img("they move as one...",FB,58,WHITE),W/2,330,1,clamp((t-3.2)/0.3))
     else:
         k=t-TC; put(c,text_img("CHAOS.",FB,120,RED),W/2,330,0.7+0.3*eback(min(1,k/0.4)),clamp(k/0.2))
-        if t>DUR-4: pill(c,"THIS IS CHAOS THEORY",W/2,1650,RED,WHITE,clamp((t-DUR+4)/0.3),42)
+        if t>DUR-4: pill(c,"THIS IS CHAOS THEORY",W/2,1380,RED,WHITE,clamp((t-DUR+4)/0.3),52); pill(c,"FOLLOW FOR MORE",W/2,1480,GOLD,(8,12,24),clamp((t-DUR+4)/0.3),44)
     return c.convert("RGB")
 au=Audio(DUR); au.pad([130.8,196,261.6,329.6],0,DUR,0.06)
 prev=None

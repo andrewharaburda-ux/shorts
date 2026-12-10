@@ -3,7 +3,7 @@ from asmrlib import *
 SCR="/tmp/claude-0/s/348676788378/scratchpad/"; OUT="/home/user/youtube/shorts/anim_multiply.mp4"
 G=900.0; BR=11; CAP=400; dt=1/600
 import os
-P=float(os.environ.get('P','0.3'))
+P=float(os.environ.get('P','0.27'))
 rnd=random.Random(7)
 balls=[[CX,CY-200,260.0,0.0,0.0]]
 snaps=[]; bounces=[]; t=0; endt=None
@@ -43,7 +43,7 @@ def frame(tt):
         put(c,text_img("EVERY BOUNCE",FB,96,WHITE),W/2,300,1,a); put(c,text_img("= ONE MORE BALL",FB,96,GOLD),W/2,410,1,a)
     else:
         put(c,text_img(f"{n} BALLS",FB,110,GOLD if n>=CAP else WHITE),W/2,360,1,1)
-    if n>=CAP and tt>endt+1: pill(c,"GUESS HOW LONG IT TOOK?",W/2,1600,RED,WHITE,clamp((tt-endt-1)/0.3),40)
+    if n>=CAP and tt>endt+1: pill(c,"GUESS HOW LONG IT TOOK?",W/2,1380,RED,WHITE,clamp((tt-endt-1)/0.3),52); pill(c,"FOLLOW FOR MORE",W/2,1480,GOLD,(8,12,24),clamp((tt-endt-1)/0.3),44)
     return c.convert("RGB")
 au=Audio(DUR); au.pad([130.8,196,261.6,329.6],0,DUR,0.05)
 last=-1

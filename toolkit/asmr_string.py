@@ -46,7 +46,7 @@ def frame(t):
     else:
         k=t-HOOK-DRAW
         put(c,text_img(f"{NB} bounces later...",FB,76,GOLD),W/2,400,0.8+0.2*eback(k/0.4),clamp(k/0.3))
-        if k>1.6: pill(c,"FOLLOW FOR MORE",W/2,1640,RED,WHITE,clamp((k-1.6)/0.3),42)
+        if k>1.6: pill(c,"FOLLOW FOR MORE",W/2,1400,RED,WHITE,clamp((k-1.6)/0.3),54)
     return c.convert("RGB")
 au=Audio(DUR); au.pad([130.8,196,261.6,329.6],0,DUR,0.05)
 last=-1

@@ -107,7 +107,7 @@ def frame(t):
             k=st-SIM_END
             put(c,text_img("ESCAPED!",FB,130,GOLD),W/2,400,0.7+0.3*eback(k/0.4),clamp(k/0.2))
             if k>1.2: put(c,text_img("Watch it again?",FS,56,GRAY),W/2,520,1,clamp((k-1.2)/0.3))
-            if k>2.0: pill(c,"FOLLOW FOR MORE",W/2,1640,RED,WHITE,clamp((k-2.0)/0.3),42)
+            if k>2.0: pill(c,"FOLLOW FOR MORE",W/2,1400,RED,WHITE,clamp((k-2.0)/0.3),54)
     return c.convert("RGB")
 # ---------- sound ----------
 au=Audio(DUR)

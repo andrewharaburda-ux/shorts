@@ -31,7 +31,7 @@ def frame(t):
         put(c,text_img("36 CURVES",FB,100,WHITE),W/2,300,1,a); put(c,text_img("DRAWN AT ONCE",FB,90,GOLD),W/2,410,1,a)
     elif t>DRAW:
         k=t-DRAW; put(c,text_img("MATH IS ART",FB,104,GOLD),W/2,360,0.7+0.3*eback(min(1,k/0.4)),clamp(k/0.2))
-        if t>DRAW+1: pill(c,"WHICH ONE IS YOUR FAVORITE?",W/2,1700,RED,WHITE,clamp((t-DRAW-1)/0.3),38)
+        if t>DRAW+1: pill(c,"WHICH ONE IS YOUR FAVORITE?",W/2,1570,RED,WHITE,clamp((t-DRAW-1)/0.3),52); pill(c,"FOLLOW FOR MORE",W/2,1655,GOLD,(8,12,24),clamp((t-DRAW-1)/0.3),44)
     return c.convert("RGB")
 au=Audio(DUR); au.pad([130.8,196,261.6,329.6],0,DUR,0.06)
 for j in range(48):

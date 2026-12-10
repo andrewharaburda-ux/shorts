@@ -70,7 +70,7 @@ def frame(t):
     else:
         k=s-GAME; put(c,text_img(f"{NAMES[WIN]} WINS!",FB,120,COLS[WIN]),W/2,290,0.7+0.3*eback(k/0.4),clamp(k/0.2))
         if k>1.2: put(c,text_img("Did your color win?",FS,56,WHITE),W/2,1580,1,clamp((k-1.2)/0.3))
-        if k>2.2: pill(c,"FOLLOW FOR MORE",W/2,1680,RED,WHITE,clamp((k-2.2)/0.3),42)
+        if k>2.2: pill(c,"FOLLOW FOR MORE",W/2,1490,RED,WHITE,clamp((k-2.2)/0.3),54)
     return c.convert("RGB")
 au=Audio(DUR); au.pad([130.8,196,261.6,329.6],0,DUR,0.05)
 ir=[0]*K; last=[-1]*K; OCT=[0.5,1.0,0.75]

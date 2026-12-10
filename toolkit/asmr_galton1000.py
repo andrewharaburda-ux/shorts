@@ -64,7 +64,7 @@ def frame(t):
         c.alpha_composite(L2)
         put(c,text_img("THE BELL CURVE",FB,100,GOLD),W/2,360,0.7+0.3*eback(k/0.4),clamp(k/0.2))
         if k>1.2: put(c,text_img("Random every time. Same shape every time.",FS,42,WHITE),W/2,460,1,clamp((k-1.2)/0.3))
-        if k>2.4: pill(c,"FOLLOW FOR MORE",W/2,1660,RED,WHITE,clamp((k-2.4)/0.3),42)
+        if k>2.4: pill(c,"FOLLOW FOR MORE",W/2,1640,RED,WHITE,clamp((k-2.4)/0.3),54)
     return c.convert("RGB")
 au=Audio(DUR); au.pad([130.8,196,261.6,329.6],0,DUR,0.06)
 rr=random.Random(3)

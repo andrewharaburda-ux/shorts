@@ -26,7 +26,7 @@ def frame(t):
         put(c,text_img(f"{max(0,int(math.ceil(CYC-t)))}",FB,90,WHITE),W/2,330,1,0.85)
     else:
         k=t-(CYC-0.3); put(c,text_img("PERFECT SYNC",FB,104,GOLD),W/2,330,0.7+0.3*eback(min(1,k/0.4)),clamp(k/0.2))
-        if t>CYC+1.2: pill(c,"WATCH IT AGAIN",W/2,1600,RED,WHITE,clamp((t-CYC-1.2)/0.3),42)
+        if t>CYC+1.2: pill(c,"WATCH IT AGAIN",W/2,1380,RED,WHITE,clamp((t-CYC-1.2)/0.3),52); pill(c,"FOLLOW FOR MORE",W/2,1480,GOLD,(8,12,24),clamp((t-CYC-1.2)/0.3),44)
     return c.convert("RGB")
 au=Audio(DUR); au.pad([130.8,196,261.6,329.6],0,DUR,0.05)
 NOTES=[SCALE[i%len(SCALE)]*(0.5 if i<len(SCALE) else 1.0) for i in range(N)]

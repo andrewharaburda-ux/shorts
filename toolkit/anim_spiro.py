@@ -27,7 +27,7 @@ def frame(t):
         put(c,text_img("ONE LINE.",FB,100,WHITE),W/2,300,1,a); put(c,text_img("NEVER LIFTS.",FB,100,GOLD),W/2,410,1,a)
     elif t>DRAW:
         k=t-DRAW; put(c,text_img("DONE ✨".replace(" ✨",""),FB,110,GOLD),W/2,330,0.7+0.3*eback(min(1,k/0.4)),clamp(k/0.2))
-        if t>DRAW+1: pill(c,"WHAT DOES IT LOOK LIKE TO YOU?",W/2,1620,RED,WHITE,clamp((t-DRAW-1)/0.3),38)
+        if t>DRAW+1: pill(c,"WHAT DOES IT LOOK LIKE TO YOU?",W/2,1380,RED,WHITE,clamp((t-DRAW-1)/0.3),52); pill(c,"FOLLOW FOR MORE",W/2,1480,GOLD,(8,12,24),clamp((t-DRAW-1)/0.3),44)
     return c.convert("RGB")
 au=Audio(DUR); au.pad([130.8,196,261.6,329.6],0,DUR,0.06)
 NL=60

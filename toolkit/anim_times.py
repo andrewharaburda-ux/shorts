@@ -22,7 +22,7 @@ def frame(t):
     else:
         put(c,text_img(f"× {round(k) if abs(k-round(k))<0.02 else round(k,1)}",FB,100,WHITE),W/2,340,1,clamp((t-3.0)/0.3))
     put(c,text_img("connect every dot n to dot n × k",FB,40,GRAY),W/2,1560,1,clamp((t-3.0)/0.3)*(1-clamp((t-T1)/0.3)))
-    if t>T1+0.5: pill(c,"WHICH SHAPE WAS YOUR FAVORITE?",W/2,1620,RED,WHITE,clamp((t-T1-0.5)/0.3),38)
+    if t>T1+0.5: pill(c,"WHICH SHAPE WAS YOUR FAVORITE?",W/2,1380,RED,WHITE,clamp((t-T1-0.5)/0.3),52); pill(c,"FOLLOW FOR MORE",W/2,1480,GOLD,(8,12,24),clamp((t-T1-0.5)/0.3),44)
     return c.convert("RGB")
 au=Audio(DUR); au.pad([130.8,196,261.6,329.6],0,DUR,0.06)
 last=int(K0); j=0
