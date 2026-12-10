@@ -84,10 +84,12 @@
     "marble race",
     "oddly satisfying"
    ],
-   "uploaded": false,
+   "uploaded": true,
    "video_id": null,
-   "publish_at": null,
-   "playlist": "PLEruTVKhdq3Q"
+   "publish_at": "pozy scheduled 2026-12-10",
+   "playlist": "PLEruTVKhdq3Q",
+   "via": "pozy",
+   "pozy_post_id": "6b1afe2605183fbce170bf8e"
   },
   {
    "file": "anim_galaxy.mp4",
@@ -102,9 +104,11 @@
     "oddly satisfying",
     "rewind"
    ],
-   "uploaded": false,
+   "uploaded": true,
    "video_id": null,
-   "publish_at": null
+   "publish_at": "pozy scheduled 2026-12-10",
+   "via": "pozy",
+   "pozy_post_id": "6b1afe2817f5a854b51f7aa9"
   },
   {
    "file": "anim_chaos.mp4",
