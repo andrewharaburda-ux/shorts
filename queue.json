@@ -40,6 +40,23 @@
    "playlist": "PLEruTVKhdq3Q"
   },
   {
+   "file": "anim_pendulum.mp4",
+   "title": "16 Pendulums, One Perfect Moment #shorts",
+   "description": "Wait for the end 🤯 16 pendulums, one perfect moment\n\n#shorts #satisfying #asmr #physics #oddlysatisfying",
+   "tags": [
+    "pendulum wave",
+    "satisfying",
+    "physics",
+    "ASMR",
+    "oddly satisfying",
+    "science"
+   ],
+   "uploaded": false,
+   "video_id": null,
+   "publish_at": null,
+   "playlist": "PLWjdVtDelU5E"
+  },
+  {
    "file": "asmr_string.mp4",
    "title": "Every Bounce Draws a Line #shorts",
    "description": "A ball bounces around a circle, drawing a line with every bounce. 180 bounces later... this is what it makes.\n\n#shorts #satisfying #asmr #stringart #oddlysatisfying #relaxing #art",
@@ -56,6 +73,23 @@
    "video_id": null,
    "publish_at": null,
    "playlist": "PLWjdVtDelU5E"
+  },
+  {
+   "file": "anim_multiply.mp4",
+   "title": "Every Bounce Adds One More Ball #shorts",
+   "description": "Every bounce = one more ball. Guess how long it takes to hit 400 👇\n\n#shorts #satisfying #asmr #physics #oddlysatisfying",
+   "tags": [
+    "satisfying",
+    "physics",
+    "bouncing balls",
+    "ASMR",
+    "oddly satisfying",
+    "simulation"
+   ],
+   "uploaded": false,
+   "video_id": null,
+   "publish_at": null,
+   "playlist": "PLEruTVKhdq3Q"
   },
   {
    "file": "marble_tournament.mp4",
@@ -80,6 +114,23 @@
    "playlist": "PLEruTVKhdq3Q",
    "type": "long",
    "thumbnail": "marble_tournament_thumbnail.png"
+  },
+  {
+   "file": "anim_spiro.mp4",
+   "title": "One Line Draws Something Beautiful #shorts",
+   "description": "One line. Never lifts. Watch what it draws ✨\n\n#shorts #satisfying #asmr #physics #oddlysatisfying",
+   "tags": [
+    "spirograph",
+    "satisfying",
+    "art",
+    "ASMR",
+    "oddly satisfying",
+    "math art"
+   ],
+   "uploaded": false,
+   "video_id": null,
+   "publish_at": null,
+   "playlist": "PLWjdVtDelU5E"
   },
   {
    "file": "asmr_colors3.mp4",
@@ -265,16 +316,34 @@
     "caption": "REMATCH 😤 Last time Pink fumbled it. Redemption or another fumble? Pick one 👇🟣🟠🩷🔵\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos"
    },
    {
+    "file": "anim_pendulum.mp4",
+    "ai_label": false,
+    "posted": false,
+    "caption": "Wait for the end 🤯 16 pendulums, one perfect moment\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #oddlysatisfying #reels #satisfyingvideos"
+   },
+   {
     "file": "asmr_pink_vs_purple.mp4",
     "ai_label": false,
     "posted": false,
     "caption": "PINK vs PURPLE 1v1 😤 No excuses this time. Pick one 👇🩷🟣\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos"
    },
    {
+    "file": "anim_multiply.mp4",
+    "ai_label": false,
+    "posted": false,
+    "caption": "Every bounce = one more ball. Guess how long it takes to hit 400 👇\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #oddlysatisfying #reels #satisfyingvideos"
+   },
+   {
     "file": "ball_escape15.mp4",
     "caption": "One ball. Fifteen spinning rings. Every ring has a tiny gap, and the ball has to find each one. How fast do you think it gets out?\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #oddlysatisfying #ballescape #reels #satisfyingvideos",
     "ai_label": false,
     "posted": false
+   },
+   {
+    "file": "anim_spiro.mp4",
+    "ai_label": false,
+    "posted": false,
+    "caption": "One line. Never lifts. Watch what it draws ✨\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #oddlysatisfying #reels #satisfyingvideos"
    },
    {
     "file": "asmr_sort.mp4",
@@ -356,6 +425,11 @@
     "sent": false
    },
    {
+    "file": "anim_pendulum.mp4",
+    "caption": "Wait for the end 🤯 16 pendulums, one perfect moment #satisfying #asmr #physics #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
     "file": "asmr_pvp_round3.mp4",
     "caption": "Pink vs Purple ROUND 3. It's 1-1. Tiebreaker 😤 Who you got? 👇 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
     "sent": false
@@ -366,6 +440,11 @@
     "sent": false
    },
    {
+    "file": "anim_multiply.mp4",
+    "caption": "Every bounce = one more ball. Guess how long it takes to hit 400 👇 #satisfying #asmr #physics #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
     "file": "asmr_race6.mp4",
     "caption": "PICK FAST 📸 screenshot your color before they start 👇 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
     "sent": false
@@ -373,6 +452,11 @@
    {
     "file": "ball_escape15.mp4",
     "caption": "Can it escape all 15 rings? 😳 #satisfying #asmr #physics #ballescape #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "anim_spiro.mp4",
+    "caption": "One line. Never lifts. Watch what it draws ✨ #satisfying #asmr #physics #oddlysatisfying #fyp",
     "sent": false
    },
    {
