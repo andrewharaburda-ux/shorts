@@ -61,10 +61,12 @@
     "oddly satisfying",
     "ASMR"
    ],
-   "uploaded": false,
-   "video_id": null,
-   "publish_at": null,
-   "playlist": "PLEruTVKhdq3Q"
+   "uploaded": true,
+   "video_id": "Kzb6RdHVBp8",
+   "publish_at": "public on upload 2026-12-10 (pozy)",
+   "playlist": "PLEruTVKhdq3Q",
+   "via": "pozy",
+   "pozy_post_id": "6b1b31fe996cc1ef0d9c33f2"
   },
   {
    "file": "marble_tournament.mp4",
@@ -123,11 +125,9 @@
     "oddly satisfying",
     "rewind"
    ],
-   "uploaded": true,
+   "uploaded": false,
    "video_id": null,
-   "publish_at": "pozy scheduled 2026-12-10",
-   "via": "pozy",
-   "pozy_post_id": "6b1afe2817f5a854b51f7aa9"
+   "publish_at": null
   },
   {
    "file": "anim_chaos.mp4",
@@ -548,6 +548,13 @@
   "note": "Posted manually by the user; the daily routine sends the file and caption.",
   "queue": [
    {
+    "file": "ball_1000rings.mp4",
+    "caption": "Guess how many bounces it takes to escape 1,000 rings",
+    "sent": true,
+    "sent_on": "2026-12-10",
+    "pozy_post_id": "6b1b31f9555ca22a2e1dd0c4"
+   },
+   {
     "file": "asmr_race4b.mp4",
     "caption": "Pick your color before they start \ud83d\udc47 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
     "sent": true,
@@ -600,14 +607,13 @@
     "caption": "PICK ONE NOW \ud83d\udd34\ud83d\udfe2\ud83d\udfe1\ud83d\udd35 only one escapes first \ud83d\udc47 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
     "sent": true,
     "sent_on": "2026-12-10",
-    "pozy_post_id": "6b1ad0b567cdc831c2d61c63"
+    "pozy_post_id": "6b1b31e78d0f10680559ec98",
+    "note": "moved to 21:30"
    },
    {
     "file": "anim_times.mp4",
     "caption": "300 dots. One rule. Watch the shapes appear \ud83e\udd2f #satisfying #mathart #physics #oddlysatisfying #fyp",
-    "sent": true,
-    "sent_on": "2026-12-10",
-    "pozy_post_id": "6b1ad0b667cdc831c2d61c78"
+    "sent": false
    },
    {
     "file": "asmr_race6.mp4",
