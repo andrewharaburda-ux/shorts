@@ -2,74 +2,31 @@
  "publish_time_central": "17:00",
  "queue": [
   {
-   "file": "asmr_sort.mp4",
-   "title": "Watch a Computer Sort a Rainbow #shorts",
-   "description": "100 shuffled rainbow bars, sorted by a computer using merge sort. Each beep is one move. It takes 672 moves to put the rainbow back in order.\n\n#shorts #satisfying #asmr #sorting #coding #oddlysatisfying #algorithm",
+   "file": "bubbles.mp4",
+   "title": "The 6 Biggest Bubbles in History (And How Every One Popped)",
+   "description": "A tulip bulb worth a house. Isaac Newton losing a fortune. A stock market that took 34 years to recover. These are the six biggest financial bubbles in history: how they grew, how they popped, and the four steps every bubble follows.\n\nChapters\n0:00 Intro\n0:32 #1 Tulip Mania (1637)\n1:43 #2 The Mississippi Bubble (1720)\n2:49 #3 The South Sea Bubble (1720)\n3:58 #4 The Great Crash (1929)\n5:11 #5 Japan's Bubble Economy (1989)\n6:22 #6 The Dot-Com Bubble (2000)\n7:23 The 4 steps every bubble follows\n7:55 Is there a bubble today?\n\nIs there a bubble today? Tell me what you think in the comments.\n\nCharts are simplified. The tulip and Mississippi charts are approximate, because records from the time are incomplete. This video is history, not financial advice.\n\n#history #stockmarket #money #economics #bubble",
    "tags": [
-    "sorting algorithm",
-    "merge sort",
-    "rainbow",
-    "satisfying",
-    "ASMR",
-    "coding",
-    "computer science",
-    "oddly satisfying"
+    "financial bubbles",
+    "stock market crash",
+    "tulip mania",
+    "south sea bubble",
+    "isaac newton",
+    "1929 crash",
+    "great depression",
+    "japan bubble",
+    "dot com bubble",
+    "nasdaq",
+    "economic history",
+    "money history",
+    "history documentary"
    ],
-   "uploaded": false,
-   "video_id": null,
-   "publish_at": null,
-   "playlist": "PLWjdVtDelU5E"
-  },
-  {
-   "file": "anim_chaos.mp4",
-   "title": "50 Pendulums, 0.001° Apart. Then This Happens #shorts",
-   "description": "50 pendulums. 0.001° apart. Watch what happens 😳\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
-   "tags": [
-    "chaos theory",
-    "double pendulum",
-    "physics",
-    "satisfying",
-    "science",
-    "butterfly effect"
-   ],
-   "uploaded": false,
-   "video_id": null,
-   "publish_at": null,
-   "playlist": "PLWjdVtDelU5E"
-  },
-  {
-   "file": "anim_times.mp4",
-   "title": "300 Dots, One Rule, Insane Shapes #shorts",
-   "description": "300 dots. One rule. Watch the shapes appear 🤯\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
-   "tags": [
-    "math",
-    "times table",
-    "satisfying",
-    "math art",
-    "mesmerizing",
-    "oddly satisfying"
-   ],
-   "uploaded": false,
-   "video_id": null,
-   "publish_at": null,
-   "playlist": "PLWjdVtDelU5E"
-  },
-  {
-   "file": "anim_lissajous.mp4",
-   "title": "36 Curves Drawn at Once #shorts",
-   "description": "36 curves drawn at the same time. Which one's your favorite? 👇\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
-   "tags": [
-    "lissajous",
-    "math art",
-    "satisfying",
-    "mesmerizing",
-    "oddly satisfying",
-    "geometry"
-   ],
-   "uploaded": false,
-   "video_id": null,
-   "publish_at": null,
-   "playlist": "PLWjdVtDelU5E"
+   "uploaded": true,
+   "video_id": "BR7Fadnqt1c",
+   "publish_at": "2026-12-09 (posted public immediately)",
+   "playlist": null,
+   "type": "long",
+   "thumbnail": "bubbles_thumbnail.png",
+   "category_id": "27"
   },
   {
    "file": "asmr_pink_revenge.mp4",
@@ -91,9 +48,98 @@
    "playlist": "PLEruTVKhdq3Q"
   },
   {
+   "file": "anim_chaos.mp4",
+   "title": "50 Pendulums, 0.001\u00b0 Apart. Then This Happens #shorts",
+   "description": "50 pendulums. 0.001\u00b0 apart. Watch what happens \ud83d\ude33\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
+   "tags": [
+    "chaos theory",
+    "double pendulum",
+    "physics",
+    "satisfying",
+    "science",
+    "butterfly effect"
+   ],
+   "uploaded": false,
+   "video_id": null,
+   "publish_at": null,
+   "playlist": "PLWjdVtDelU5E"
+  },
+  {
+   "file": "asmr_race4b.mp4",
+   "title": "Which Ball Escapes First? Pick One! #shorts",
+   "description": "Four balls, four mazes of spinning rings. Pick your color before they start. Comment if yours won!\n\n#shorts #satisfying #asmr #physics #ballrace #oddlysatisfying",
+   "tags": [
+    "ball race",
+    "which ball wins",
+    "satisfying",
+    "ASMR",
+    "physics simulation",
+    "bouncing ball",
+    "pick a color",
+    "oddly satisfying"
+   ],
+   "uploaded": false,
+   "video_id": null,
+   "publish_at": null,
+   "playlist": "PLEruTVKhdq3Q"
+  },
+  {
+   "file": "anim_times.mp4",
+   "title": "300 Dots, One Rule, Insane Shapes #shorts",
+   "description": "300 dots. One rule. Watch the shapes appear \ud83e\udd2f\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
+   "tags": [
+    "math",
+    "times table",
+    "satisfying",
+    "math art",
+    "mesmerizing",
+    "oddly satisfying"
+   ],
+   "uploaded": false,
+   "video_id": null,
+   "publish_at": null,
+   "playlist": "PLWjdVtDelU5E"
+  },
+  {
+   "file": "asmr_sort.mp4",
+   "title": "Watch a Computer Sort a Rainbow #shorts",
+   "description": "100 shuffled rainbow bars, sorted by a computer using merge sort. Each beep is one move. It takes 672 moves to put the rainbow back in order.\n\n#shorts #satisfying #asmr #sorting #coding #oddlysatisfying #algorithm",
+   "tags": [
+    "sorting algorithm",
+    "merge sort",
+    "rainbow",
+    "satisfying",
+    "ASMR",
+    "coding",
+    "computer science",
+    "oddly satisfying"
+   ],
+   "uploaded": false,
+   "video_id": null,
+   "publish_at": null,
+   "playlist": "PLWjdVtDelU5E"
+  },
+  {
+   "file": "anim_lissajous.mp4",
+   "title": "36 Curves Drawn at Once #shorts",
+   "description": "36 curves drawn at the same time. Which one's your favorite? \ud83d\udc47\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
+   "tags": [
+    "lissajous",
+    "math art",
+    "satisfying",
+    "mesmerizing",
+    "oddly satisfying",
+    "geometry"
+   ],
+   "uploaded": false,
+   "video_id": null,
+   "publish_at": null,
+   "playlist": "PLWjdVtDelU5E"
+  },
+  {
    "file": "anim_pendulum.mp4",
    "title": "16 Pendulums, One Perfect Moment #shorts",
-   "description": "Wait for the end 🤯 16 pendulums, one perfect moment\n\n#shorts #satisfying #asmr #physics #oddlysatisfying",
+   "description": "Wait for the end \ud83e\udd2f 16 pendulums, one perfect moment\n\n#shorts #satisfying #asmr #physics #oddlysatisfying",
    "tags": [
     "pendulum wave",
     "satisfying",
@@ -128,7 +174,7 @@
   {
    "file": "anim_multiply.mp4",
    "title": "Every Bounce Adds One More Ball #shorts",
-   "description": "Every bounce = one more ball. Guess how long it takes to hit 400 👇\n\n#shorts #satisfying #asmr #physics #oddlysatisfying",
+   "description": "Every bounce = one more ball. Guess how long it takes to hit 400 \ud83d\udc47\n\n#shorts #satisfying #asmr #physics #oddlysatisfying",
    "tags": [
     "satisfying",
     "physics",
@@ -169,7 +215,7 @@
   {
    "file": "anim_spiro.mp4",
    "title": "One Line Draws Something Beautiful #shorts",
-   "description": "One line. Never lifts. Watch what it draws ✨\n\n#shorts #satisfying #asmr #physics #oddlysatisfying",
+   "description": "One line. Never lifts. Watch what it draws \u2728\n\n#shorts #satisfying #asmr #physics #oddlysatisfying",
    "tags": [
     "spirograph",
     "satisfying",
@@ -266,52 +312,6 @@
    "category_id": "27"
   },
   {
-   "file": "bubbles.mp4",
-   "title": "The 6 Biggest Bubbles in History (And How Every One Popped)",
-   "description": "A tulip bulb worth a house. Isaac Newton losing a fortune. A stock market that took 34 years to recover. These are the six biggest financial bubbles in history: how they grew, how they popped, and the four steps every bubble follows.\n\nChapters\n0:00 Intro\n0:32 #1 Tulip Mania (1637)\n1:43 #2 The Mississippi Bubble (1720)\n2:49 #3 The South Sea Bubble (1720)\n3:58 #4 The Great Crash (1929)\n5:11 #5 Japan's Bubble Economy (1989)\n6:22 #6 The Dot-Com Bubble (2000)\n7:23 The 4 steps every bubble follows\n7:55 Is there a bubble today?\n\nIs there a bubble today? Tell me what you think in the comments.\n\nCharts are simplified. The tulip and Mississippi charts are approximate, because records from the time are incomplete. This video is history, not financial advice.\n\n#history #stockmarket #money #economics #bubble",
-   "tags": [
-    "financial bubbles",
-    "stock market crash",
-    "tulip mania",
-    "south sea bubble",
-    "isaac newton",
-    "1929 crash",
-    "great depression",
-    "japan bubble",
-    "dot com bubble",
-    "nasdaq",
-    "economic history",
-    "money history",
-    "history documentary"
-   ],
-   "uploaded": true,
-   "video_id": "BR7Fadnqt1c",
-   "publish_at": "2026-12-09 (posted public immediately)",
-   "playlist": null,
-   "type": "long",
-   "thumbnail": "bubbles_thumbnail.png",
-   "category_id": "27"
-  },
-  {
-   "file": "asmr_race4b.mp4",
-   "title": "Which Ball Escapes First? Pick One! #shorts",
-   "description": "Four balls, four mazes of spinning rings. Pick your color before they start. Comment if yours won!\n\n#shorts #satisfying #asmr #physics #ballrace #oddlysatisfying",
-   "tags": [
-    "ball race",
-    "which ball wins",
-    "satisfying",
-    "ASMR",
-    "physics simulation",
-    "bouncing ball",
-    "pick a color",
-    "oddly satisfying"
-   ],
-   "uploaded": false,
-   "video_id": null,
-   "publish_at": null,
-   "playlist": "PLEruTVKhdq3Q"
-  },
-  {
    "file": "asmr_galton1000.mp4",
    "title": "1,000 Random Balls Make a Perfect Curve #shorts",
    "description": "1,000 balls fall through pegs. Every bounce is random, but together they always build the same bell curve. This is the Galton board.\n\n#shorts #satisfying #asmr #math #galtonboard #oddlysatisfying",
@@ -346,7 +346,7 @@
    },
    {
     "file": "asmr_race4b.mp4",
-    "caption": "Four balls, four mazes of spinning rings. Pick your color before they start. Comment if yours won!\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos",
+    "caption": "Four balls, four mazes of spinning rings. Pick your color before they start. Comment if yours won!\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos",
     "ai_label": false,
     "posted": true,
     "media_id": "17935632711167309",
@@ -354,96 +354,11 @@
    },
    {
     "file": "asmr_colors3.mp4",
-    "caption": "Three balls paint the ring their color every time they hit it. Whoever owns the most ring when time runs out wins. Pick your color now!\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #colorbattle #physics #oddlysatisfying #reels #satisfyingvideos",
+    "caption": "Three balls paint the ring their color every time they hit it. Whoever owns the most ring when time runs out wins. Pick your color now!\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #colorbattle #physics #oddlysatisfying #reels #satisfyingvideos",
     "ai_label": false,
     "posted": true,
     "media_id": "18171149512470804",
     "posted_on": "2026-12-09"
-   },
-   {
-    "file": "anim_chaos.mp4",
-    "ai_label": false,
-    "posted": false,
-    "caption": "50 pendulums. 0.001° apart. Watch what happens 😳\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #mathart #physics #oddlysatisfying #reels #satisfyingvideos"
-   },
-   {
-    "file": "asmr_pink_revenge.mp4",
-    "ai_label": false,
-    "posted": false,
-    "caption": "REMATCH 😤 Last time Pink fumbled it. Redemption or another fumble? Pick one 👇🟣🟠🩷🔵\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos"
-   },
-   {
-    "file": "anim_times.mp4",
-    "ai_label": false,
-    "posted": false,
-    "caption": "300 dots. One rule. Watch the shapes appear 🤯\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #mathart #physics #oddlysatisfying #reels #satisfyingvideos"
-   },
-   {
-    "file": "anim_pendulum.mp4",
-    "ai_label": false,
-    "posted": false,
-    "caption": "Wait for the end 🤯 16 pendulums, one perfect moment\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #oddlysatisfying #reels #satisfyingvideos"
-   },
-   {
-    "file": "anim_lissajous.mp4",
-    "ai_label": false,
-    "posted": false,
-    "caption": "36 curves drawn at the same time. Which one's your favorite? 👇\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #mathart #physics #oddlysatisfying #reels #satisfyingvideos"
-   },
-   {
-    "file": "asmr_pink_vs_purple.mp4",
-    "ai_label": false,
-    "posted": false,
-    "caption": "PINK vs PURPLE 1v1 😤 No excuses this time. Pick one 👇🩷🟣\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos"
-   },
-   {
-    "file": "anim_multiply.mp4",
-    "ai_label": false,
-    "posted": false,
-    "caption": "Every bounce = one more ball. Guess how long it takes to hit 400 👇\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #oddlysatisfying #reels #satisfyingvideos"
-   },
-   {
-    "file": "ball_escape15.mp4",
-    "caption": "One ball. Fifteen spinning rings. Every ring has a tiny gap, and the ball has to find each one. How fast do you think it gets out?\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #oddlysatisfying #ballescape #reels #satisfyingvideos",
-    "ai_label": false,
-    "posted": false
-   },
-   {
-    "file": "anim_spiro.mp4",
-    "ai_label": false,
-    "posted": false,
-    "caption": "One line. Never lifts. Watch what it draws ✨\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #oddlysatisfying #reels #satisfyingvideos"
-   },
-   {
-    "file": "asmr_sort.mp4",
-    "caption": "100 shuffled rainbow bars, sorted by a computer using merge sort. Each beep is one move. It takes 672 moves to put the rainbow back in order.\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #sorting #coding #oddlysatisfying #algorithm #reels #satisfyingvideos",
-    "ai_label": false,
-    "posted": false
-   },
-   {
-    "file": "asmr_string.mp4",
-    "caption": "A ball bounces around a circle, drawing a line with every bounce. 180 bounces later... this is what it makes.\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #stringart #oddlysatisfying #relaxing #art #reels #satisfyingvideos",
-    "ai_label": false,
-    "posted": false
-   },
-   {
-    "file": "asmr_quicksort.mp4",
-    "caption": "150 shuffled rainbow bars, sorted with quicksort. Every beep is one swap. Watch the chaos turn into a perfect rainbow.\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #sorting #coding #algorithm #oddlysatisfying #reels #satisfyingvideos",
-    "ai_label": false,
-    "posted": false
-   },
-   {
-    "file": "reels/reel_map_greenland.mp4",
-    "requires_youtube": "map_lies.mp4",
-    "ai_label": true,
-    "caption": "Greenland looks as big as Africa on most maps. It's actually 14 times smaller. 🌍\n\nThe full video, \"The Map You Grew Up With Is Lying to You\", is on YouTube now (link in bio).\n\nFollow for more maps, history and satisfying physics.\n\n#maps #geography #mercator #greenland #africa #truesize #history #learnsomethingnew #didyouknow",
-    "posted": false
-   },
-   {
-    "file": "asmr_galton1000.mp4",
-    "caption": "1,000 balls fall through pegs. Every bounce is random, but together they always build the same bell curve. This is the Galton board.\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #math #galtonboard #oddlysatisfying #reels #satisfyingvideos",
-    "ai_label": false,
-    "posted": false
    },
    {
     "file": "asmr_race5.mp4",
@@ -453,16 +368,101 @@
     "posted_on": "2026-12-09"
    },
    {
-    "file": "asmr_pvp_round3.mp4",
+    "file": "asmr_pink_revenge.mp4",
     "ai_label": false,
     "posted": false,
-    "caption": "ROUND 3 😤 Pink vs Purple, it's 1-1. Tiebreaker. Who you got? 👇🩷🟣\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos"
+    "caption": "REMATCH \ud83d\ude24 Last time Pink fumbled it. Redemption or another fumble? Pick one \ud83d\udc47\ud83d\udfe3\ud83d\udfe0\ud83e\ude77\ud83d\udd35\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos"
+   },
+   {
+    "file": "anim_chaos.mp4",
+    "ai_label": false,
+    "posted": false,
+    "caption": "50 pendulums. 0.001\u00b0 apart. Watch what happens \ud83d\ude33\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #mathart #physics #oddlysatisfying #reels #satisfyingvideos"
+   },
+   {
+    "file": "asmr_pink_vs_purple.mp4",
+    "ai_label": false,
+    "posted": false,
+    "caption": "PINK vs PURPLE 1v1 \ud83d\ude24 No excuses this time. Pick one \ud83d\udc47\ud83e\ude77\ud83d\udfe3\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos"
    },
    {
     "file": "asmr_race6.mp4",
     "ai_label": false,
     "posted": false,
-    "caption": "PICK FAST 📸 Screenshot your color before they start 👇\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos"
+    "caption": "PICK FAST \ud83d\udcf8 Screenshot your color before they start \ud83d\udc47\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos"
+   },
+   {
+    "file": "asmr_pvp_round3.mp4",
+    "ai_label": false,
+    "posted": false,
+    "caption": "ROUND 3 \ud83d\ude24 Pink vs Purple, it's 1-1. Tiebreaker. Who you got? \ud83d\udc47\ud83e\ude77\ud83d\udfe3\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos"
+   },
+   {
+    "file": "anim_times.mp4",
+    "ai_label": false,
+    "posted": false,
+    "caption": "300 dots. One rule. Watch the shapes appear \ud83e\udd2f\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #mathart #physics #oddlysatisfying #reels #satisfyingvideos"
+   },
+   {
+    "file": "anim_pendulum.mp4",
+    "ai_label": false,
+    "posted": false,
+    "caption": "Wait for the end \ud83e\udd2f 16 pendulums, one perfect moment\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #physics #oddlysatisfying #reels #satisfyingvideos"
+   },
+   {
+    "file": "anim_lissajous.mp4",
+    "ai_label": false,
+    "posted": false,
+    "caption": "36 curves drawn at the same time. Which one's your favorite? \ud83d\udc47\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #mathart #physics #oddlysatisfying #reels #satisfyingvideos"
+   },
+   {
+    "file": "anim_multiply.mp4",
+    "ai_label": false,
+    "posted": false,
+    "caption": "Every bounce = one more ball. Guess how long it takes to hit 400 \ud83d\udc47\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #physics #oddlysatisfying #reels #satisfyingvideos"
+   },
+   {
+    "file": "ball_escape15.mp4",
+    "caption": "One ball. Fifteen spinning rings. Every ring has a tiny gap, and the ball has to find each one. How fast do you think it gets out?\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #physics #oddlysatisfying #ballescape #reels #satisfyingvideos",
+    "ai_label": false,
+    "posted": false
+   },
+   {
+    "file": "anim_spiro.mp4",
+    "ai_label": false,
+    "posted": false,
+    "caption": "One line. Never lifts. Watch what it draws \u2728\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #physics #oddlysatisfying #reels #satisfyingvideos"
+   },
+   {
+    "file": "asmr_sort.mp4",
+    "caption": "100 shuffled rainbow bars, sorted by a computer using merge sort. Each beep is one move. It takes 672 moves to put the rainbow back in order.\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #sorting #coding #oddlysatisfying #algorithm #reels #satisfyingvideos",
+    "ai_label": false,
+    "posted": false
+   },
+   {
+    "file": "asmr_string.mp4",
+    "caption": "A ball bounces around a circle, drawing a line with every bounce. 180 bounces later... this is what it makes.\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #stringart #oddlysatisfying #relaxing #art #reels #satisfyingvideos",
+    "ai_label": false,
+    "posted": false
+   },
+   {
+    "file": "asmr_quicksort.mp4",
+    "caption": "150 shuffled rainbow bars, sorted with quicksort. Every beep is one swap. Watch the chaos turn into a perfect rainbow.\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #sorting #coding #algorithm #oddlysatisfying #reels #satisfyingvideos",
+    "ai_label": false,
+    "posted": false
+   },
+   {
+    "file": "reels/reel_map_greenland.mp4",
+    "requires_youtube": "map_lies.mp4",
+    "ai_label": true,
+    "caption": "Greenland looks as big as Africa on most maps. It's actually 14 times smaller. \ud83c\udf0d\n\nThe full video, \"The Map You Grew Up With Is Lying to You\", is on YouTube now (link in bio).\n\nFollow for more maps, history and satisfying physics.\n\n#maps #geography #mercator #greenland #africa #truesize #history #learnsomethingnew #didyouknow",
+    "posted": false
+   },
+   {
+    "file": "asmr_galton1000.mp4",
+    "caption": "1,000 balls fall through pegs. Every bounce is random, but together they always build the same bell curve. This is the Galton board.\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #math #galtonboard #oddlysatisfying #reels #satisfyingvideos",
+    "ai_label": false,
+    "posted": false
    }
   ]
  },
@@ -471,106 +471,106 @@
   "queue": [
    {
     "file": "asmr_race4b.mp4",
-    "caption": "Pick your color before they start 👇 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
+    "caption": "Pick your color before they start \ud83d\udc47 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
     "sent": true,
     "sent_on": "2026-12-09"
    },
    {
     "file": "asmr_pink_revenge.mp4",
-    "caption": "Rematch time 😤 Does Pink redeem itself or fumble again? Pick your color before they start 👇 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
+    "caption": "Rematch time \ud83d\ude24 Does Pink redeem itself or fumble again? Pick your color before they start \ud83d\udc47 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
     "sent": true,
     "sent_on": "2026-12-09"
    },
    {
     "file": "asmr_pink_vs_purple.mp4",
-    "caption": "Pink vs Purple. 1v1. No excuses this time 😤 Who are you picking? 👇 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
+    "caption": "Pink vs Purple. 1v1. No excuses this time \ud83d\ude24 Who are you picking? \ud83d\udc47 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
     "sent": true,
     "sent_on": "2026-12-09",
     "pozy_post_id": "6b1a0edb313cca4982306381"
    },
    {
+    "file": "asmr_pvp_round3.mp4",
+    "caption": "Pink vs Purple ROUND 3. It's 1-1. Tiebreaker \ud83d\ude24 Who you got? \ud83d\udc47 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
     "file": "anim_chaos.mp4",
-    "caption": "50 pendulums. 0.001° apart. Watch what happens 😳 #satisfying #mathart #physics #oddlysatisfying #fyp",
+    "caption": "50 pendulums. 0.001\u00b0 apart. Watch what happens \ud83d\ude33 #satisfying #mathart #physics #oddlysatisfying #fyp",
     "sent": false
    },
    {
     "file": "asmr_race5.mp4",
-    "caption": "PICK ONE NOW 🔴🟢🟡🔵 only one escapes first 👇 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
+    "caption": "PICK ONE NOW \ud83d\udd34\ud83d\udfe2\ud83d\udfe1\ud83d\udd35 only one escapes first \ud83d\udc47 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
     "sent": false
    },
    {
     "file": "anim_times.mp4",
-    "caption": "300 dots. One rule. Watch the shapes appear 🤯 #satisfying #mathart #physics #oddlysatisfying #fyp",
-    "sent": false
-   },
-   {
-    "file": "anim_pendulum.mp4",
-    "caption": "Wait for the end 🤯 16 pendulums, one perfect moment #satisfying #asmr #physics #oddlysatisfying #fyp",
-    "sent": false
-   },
-   {
-    "file": "anim_lissajous.mp4",
-    "caption": "36 curves drawn at the same time. Which one's your favorite? 👇 #satisfying #mathart #physics #oddlysatisfying #fyp",
-    "sent": false
-   },
-   {
-    "file": "asmr_pvp_round3.mp4",
-    "caption": "Pink vs Purple ROUND 3. It's 1-1. Tiebreaker 😤 Who you got? 👇 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
-    "sent": false
-   },
-   {
-    "file": "asmr_colors3.mp4",
-    "caption": "Red, blue or green? Comment before it ends 👇 #satisfying #asmr #physics #colors #oddlysatisfying #fyp",
-    "sent": false
-   },
-   {
-    "file": "anim_multiply.mp4",
-    "caption": "Every bounce = one more ball. Guess how long it takes to hit 400 👇 #satisfying #asmr #physics #oddlysatisfying #fyp",
+    "caption": "300 dots. One rule. Watch the shapes appear \ud83e\udd2f #satisfying #mathart #physics #oddlysatisfying #fyp",
     "sent": false
    },
    {
     "file": "asmr_race6.mp4",
-    "caption": "PICK FAST 📸 screenshot your color before they start 👇 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
+    "caption": "PICK FAST \ud83d\udcf8 screenshot your color before they start \ud83d\udc47 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "anim_pendulum.mp4",
+    "caption": "Wait for the end \ud83e\udd2f 16 pendulums, one perfect moment #satisfying #asmr #physics #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "asmr_colors3.mp4",
+    "caption": "Red, blue or green? Comment before it ends \ud83d\udc47 #satisfying #asmr #physics #colors #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "anim_lissajous.mp4",
+    "caption": "36 curves drawn at the same time. Which one's your favorite? \ud83d\udc47 #satisfying #mathart #physics #oddlysatisfying #fyp",
     "sent": false
    },
    {
     "file": "ball_escape15.mp4",
-    "caption": "Can it escape all 15 rings? 😳 #satisfying #asmr #physics #ballescape #oddlysatisfying #fyp",
+    "caption": "Can it escape all 15 rings? \ud83d\ude33 #satisfying #asmr #physics #ballescape #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "anim_multiply.mp4",
+    "caption": "Every bounce = one more ball. Guess how long it takes to hit 400 \ud83d\udc47 #satisfying #asmr #physics #oddlysatisfying #fyp",
     "sent": false
    },
    {
     "file": "anim_spiro.mp4",
-    "caption": "One line. Never lifts. Watch what it draws ✨ #satisfying #asmr #physics #oddlysatisfying #fyp",
+    "caption": "One line. Never lifts. Watch what it draws \u2728 #satisfying #asmr #physics #oddlysatisfying #fyp",
     "sent": false
    },
    {
     "file": "asmr_sort.mp4",
-    "caption": "A computer sorting a rainbow, one beep per move 🌈 #satisfying #asmr #coding #sorting #oddlysatisfying #fyp",
+    "caption": "A computer sorting a rainbow, one beep per move \ud83c\udf08 #satisfying #asmr #coding #sorting #oddlysatisfying #fyp",
     "sent": false
    },
    {
     "file": "reels/reel_bubbles_1929.mp4",
-    "caption": "In 1929 you could buy stocks with 10% down. Then the market fell 89% 📉 #history #stockmarket #1929 #money #learnontiktok #fyp",
+    "caption": "In 1929 you could buy stocks with 10% down. Then the market fell 89% \ud83d\udcc9 #history #stockmarket #1929 #money #learnontiktok #fyp",
     "sent": false
    },
    {
     "file": "asmr_string.mp4",
-    "caption": "Every bounce draws a line 🎨 #satisfying #asmr #physics #art #oddlysatisfying #fyp",
+    "caption": "Every bounce draws a line \ud83c\udfa8 #satisfying #asmr #physics #art #oddlysatisfying #fyp",
     "sent": false
    },
    {
     "file": "asmr_quicksort.mp4",
-    "caption": "Quicksort untangling a rainbow 🌈 #satisfying #asmr #coding #sorting #oddlysatisfying #fyp",
+    "caption": "Quicksort untangling a rainbow \ud83c\udf08 #satisfying #asmr #coding #sorting #oddlysatisfying #fyp",
     "sent": false
    },
    {
     "file": "asmr_galton1000.mp4",
-    "caption": "1,000 random balls always make the same shape 🤯 #satisfying #asmr #physics #math #oddlysatisfying #fyp",
+    "caption": "1,000 random balls always make the same shape \ud83e\udd2f #satisfying #asmr #physics #math #oddlysatisfying #fyp",
     "sent": false
    },
    {
     "file": "reels/reel_map_greenland.mp4",
-    "caption": "Greenland is 14x smaller than Africa. Maps lied to you 🌍 #maps #geography #mercator #learnontiktok #didyouknow #fyp",
+    "caption": "Greenland is 14x smaller than Africa. Maps lied to you \ud83c\udf0d #maps #geography #mercator #learnontiktok #didyouknow #fyp",
     "sent": false,
     "requires_youtube": "map_lies.mp4"
    }
