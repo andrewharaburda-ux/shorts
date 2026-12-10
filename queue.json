@@ -91,10 +91,12 @@
     "ASMR",
     "guess"
    ],
-   "uploaded": false,
-   "video_id": null,
+   "uploaded": true,
+   "video_id": "tmNAfLAI9uc",
    "publish_at": null,
-   "playlist": "PLEruTVKhdq3Q"
+   "playlist": "PLEruTVKhdq3Q",
+   "pozy_post_id": "6b1b39647e911f16e790c56f",
+   "added_to_playlist": true
   },
   {
    "file": "marble_tournament.mp4",
@@ -464,8 +466,9 @@
    {
     "file": "ball_split.mp4",
     "caption": "Every blade hit = +1 ball \ud83e\udd2f How many until the circle BREAKS? Guess before it ends \ud83d\udc47\n\n#satisfying #physics #oddlysatisfying #asmr",
-    "posted": false,
-    "ai_label": false
+    "posted": true,
+    "ai_label": false,
+    "media_id": "18103870730091159"
    },
    {
     "file": "ball_escape100.mp4",
@@ -655,7 +658,9 @@
    {
     "file": "ball_split.mp4",
     "caption": "Every blade hit = +1 ball \ud83e\udd2f How many until the circle BREAKS? Guess before it ends \ud83d\udc47 #satisfying #physics #oddlysatisfying #asmr #fyp",
-    "sent": false
+    "sent": true,
+    "pozy_post_id": "6b1b395e230584ff0f44d8cf",
+    "tiktok_id": "7717825395810258190"
    },
    {
     "file": "anim_times.mp4",
@@ -728,6 +733,22 @@
     "sent": false,
     "requires_youtube": "map_lies.mp4"
    }
+  ]
+ },
+ "privated_flops": {
+  "note": "Set private 2026-12-10 at user's request ('delete the ones that did bad'); 1-4 views, off-brand. Reversible.",
+  "youtube": [
+   "DGRwETZr7iI",
+   "wSkLQSaOulU",
+   "PNzOs-9rsx4",
+   "h7GpAQp7csw",
+   "dDbJC9G5_io",
+   "Fc9NQeDxSWA",
+   "8nnThj_La-I",
+   "ogNqBxAJDvQ",
+   "8ZWiJB569Vk",
+   "6_7g816bfyo",
+   "uzJu1TH02uM"
   ]
  }
 }
