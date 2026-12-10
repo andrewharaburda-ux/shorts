@@ -42,9 +42,9 @@
     "oddly satisfying",
     "revenge"
    ],
-   "uploaded": false,
-   "video_id": null,
-   "publish_at": null,
+   "uploaded": true,
+   "video_id": "WQtm7athKqk",
+   "publish_at": "public on upload 2026-12-10",
    "playlist": "PLEruTVKhdq3Q"
   },
   {
@@ -405,8 +405,10 @@
    {
     "file": "asmr_pink_revenge.mp4",
     "ai_label": false,
-    "posted": false,
-    "caption": "REMATCH \ud83d\ude24 Last time Pink fumbled it. Redemption or another fumble? Pick one \ud83d\udc47\ud83d\udfe3\ud83d\udfe0\ud83e\ude77\ud83d\udd35\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos"
+    "posted": true,
+    "caption": "REMATCH \ud83d\ude24 Last time Pink fumbled it. Redemption or another fumble? Pick one \ud83d\udc47\ud83d\udfe3\ud83d\udfe0\ud83e\ude77\ud83d\udd35\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #physics #ballrace #oddlysatisfying #reels #satisfyingvideos",
+    "media_id": "18384577732240847",
+    "posted_on": "2026-12-10"
    },
    {
     "file": "asmr_pink_vs_everyone.mp4",
