@@ -213,32 +213,6 @@
    "playlist": "PLWjdVtDelU5E"
   },
   {
-   "file": "map_lies.mp4",
-   "title": "The Map You Grew Up With Is Lying to You",
-   "description": "Greenland looks as big as Africa. Africa is actually 14 times bigger. We drag countries across the world map and watch them shrink and grow to their true size.\n\nChapters\n0:00 Greenland vs Africa\n0:27 Why the map is wrong\n1:45 Greenland vs the Congo\n2:14 Russia vs Africa\n2:44 The USA vs Africa\n3:05 Greenland vs India\n3:29 Alaska vs the USA\n3:55 Canada vs China\n4:30 Brazil vs the USA\n4:56 Mexico vs Western Europe\n5:18 Indonesia vs the USA\n5:47 Australia vs Europe\n6:10 Japan vs Germany\n6:38 The UK vs Madagascar\n6:56 Antarctica\n7:19 What the world really looks like\n\nWhich one surprised you the most? Tell me in the comments.\n\nCountry moves are calculated on a globe, so each shape keeps its true size wherever it goes. Map data: Natural Earth.\n\n#geography #maps #mercator #truesize #education",
-   "tags": [
-    "mercator projection",
-    "true size of countries",
-    "map projection",
-    "geography",
-    "world map",
-    "greenland vs africa",
-    "true size",
-    "maps",
-    "geography facts",
-    "equal earth",
-    "africa size",
-    "education"
-   ],
-   "uploaded": false,
-   "video_id": null,
-   "publish_at": null,
-   "playlist": null,
-   "type": "long",
-   "thumbnail": "map_lies_thumbnail.png",
-   "category_id": "27"
-  },
-  {
    "file": "asmr_sort.mp4",
    "title": "Watch a Computer Sort a Rainbow #shorts",
    "description": "100 shuffled rainbow bars, sorted by a computer using merge sort. Each beep is one move. It takes 672 moves to put the rainbow back in order.\n\n#shorts #satisfying #asmr #sorting #coding #oddlysatisfying #algorithm",
@@ -567,13 +541,6 @@
     "posted": false
    },
    {
-    "file": "reels/reel_map_greenland.mp4",
-    "requires_youtube": "map_lies.mp4",
-    "ai_label": true,
-    "caption": "Greenland looks as big as Africa on most maps. It's actually 14 times smaller. \ud83c\udf0d\n\nThe full video, \"The Map You Grew Up With Is Lying to You\", is on YouTube now (link in bio).\n\nFollow for more maps, history and satisfying physics.\n\n#maps #geography #mercator #greenland #africa #truesize #history #learnsomethingnew #didyouknow",
-    "posted": false
-   },
-   {
     "file": "asmr_galton1000.mp4",
     "caption": "1,000 balls fall through pegs. Every bounce is random, but together they always build the same bell curve. This is the Galton board.\n\nMore every day on YouTube: Satisfying Physics (link in bio) \u25b6\ufe0f\n\n#satisfying #asmr #math #galtonboard #oddlysatisfying #reels #satisfyingvideos",
     "ai_label": false,
@@ -708,11 +675,6 @@
     "sent": false
    },
    {
-    "file": "reels/reel_bubbles_1929.mp4",
-    "caption": "In 1929 you could buy stocks with 10% down. Then the market fell 89% \ud83d\udcc9 #history #stockmarket #1929 #money #learnontiktok #fyp",
-    "sent": false
-   },
-   {
     "file": "asmr_string.mp4",
     "caption": "Every bounce draws a line \ud83c\udfa8 #satisfying #asmr #physics #art #oddlysatisfying #fyp",
     "sent": false
@@ -726,12 +688,6 @@
     "file": "asmr_galton1000.mp4",
     "caption": "1,000 random balls always make the same shape \ud83e\udd2f #satisfying #asmr #physics #math #oddlysatisfying #fyp",
     "sent": false
-   },
-   {
-    "file": "reels/reel_map_greenland.mp4",
-    "caption": "Greenland is 14x smaller than Africa. Maps lied to you \ud83c\udf0d #maps #geography #mercator #learnontiktok #didyouknow #fyp",
-    "sent": false,
-    "requires_youtube": "map_lies.mp4"
    }
   ]
  },
