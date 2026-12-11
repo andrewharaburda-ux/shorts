@@ -155,9 +155,11 @@
     "oddly satisfying",
     "rewind"
    ],
-   "uploaded": false,
+   "uploaded": true,
    "video_id": null,
-   "publish_at": null
+   "publish_at": "pozy scheduled 2026-12-11",
+   "via": "pozy",
+   "pozy_post_id": "6b1c2245bed7f2eb6af8dc34"
   },
   {
    "file": "anim_chaos.mp4",
@@ -171,10 +173,12 @@
     "science",
     "butterfly effect"
    ],
-   "uploaded": false,
+   "uploaded": true,
    "video_id": null,
-   "publish_at": null,
-   "playlist": "PLWjdVtDelU5E"
+   "publish_at": "pozy scheduled 2026-12-11",
+   "playlist": "PLWjdVtDelU5E",
+   "via": "pozy",
+   "pozy_post_id": "6b1c22474d9138f61174d964"
   },
   {
    "file": "asmr_race4b.mp4",
@@ -632,32 +636,44 @@
    {
     "file": "anim_times.mp4",
     "caption": "300 dots. One rule. Watch the shapes appear \ud83e\udd2f #satisfying #mathart #physics #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-11",
+    "pozy_post_id": "6b1ad0b667cdc831c2d61c78"
    },
    {
     "file": "asmr_race6.mp4",
     "caption": "PICK FAST \ud83d\udcf8 screenshot your color before they start \ud83d\udc47 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-11",
+    "pozy_post_id": "6b1c222417b3bb54720bdd7c"
    },
    {
     "file": "anim_pendulum.mp4",
     "caption": "Wait for the end \ud83e\udd2f 16 pendulums, one perfect moment #satisfying #asmr #physics #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-11",
+    "pozy_post_id": "6b1c223e29fbe2e02c0724a9"
    },
    {
     "file": "asmr_colors3.mp4",
     "caption": "Red, blue or green? Comment before it ends \ud83d\udc47 #satisfying #asmr #physics #colors #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-11",
+    "pozy_post_id": "6b1c2240bed7f2eb6af8dc15"
    },
    {
     "file": "anim_lissajous.mp4",
     "caption": "36 curves drawn at the same time. Which one's your favorite? \ud83d\udc47 #satisfying #mathart #physics #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-11",
+    "pozy_post_id": "6b1c2242f3018da3009d4058"
    },
    {
     "file": "ball_escape15.mp4",
     "caption": "Can it escape all 15 rings? \ud83d\ude33 #satisfying #asmr #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-11",
+    "pozy_post_id": "6b1c22434d9138f61174d95c"
    },
    {
     "file": "anim_multiply.mp4",
