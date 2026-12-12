@@ -4,6 +4,7 @@ from ring_combo_sim import simulate, combos, CX, CY, R, SP, BR, GAP
 SCR="/tmp/claude-0/s/348676788378/scratchpad/"
 N=int(sys.argv[sys.argv.index("--n")+1]) if "--n" in sys.argv else 100
 SEED=int(sys.argv[sys.argv.index("--seed")+1]) if "--seed" in sys.argv else 2
+HUE=float(sys.argv[sys.argv.index("--hue")+1]) if "--hue" in sys.argv else 0.0
 OUT=f"/home/user/youtube/shorts/ball_rings{N}_s{SEED}.mp4"
 RMAX=470; T0=0.0
 samp,bounces,breaks,(spin,phase,grp)=simulate(N,SEED)
@@ -14,7 +15,7 @@ bounce_arr=np.array(bounces); break_arr=np.array(breaks)
 def state(st):
     i=min(len(samp)-1,max(0,int(st*120))); return samp[i]
 def col(i,a=255):
-    r,g,b=colorsys.hsv_to_rgb((i/N)*0.9,0.75,1.0); return (int(r*255),int(g*255),int(b*255),a)
+    r,g,b=colorsys.hsv_to_rgb((HUE+(i/N)*0.9)%1.0,0.75,1.0); return (int(r*255),int(g*255),int(b*255),a)
 # combo popups: runs of 4+ rings passed at once
 POPS=[(c[-1],len(c)) for c in cmb if len(c)>=4]
 PR=random.Random(3)
@@ -86,7 +87,7 @@ def frame(t):
     return c.convert("RGB")
 if "--still" in sys.argv:
     for a in sys.argv[sys.argv.index("--still")+1:]:
-        frame(float(a)).save(SCR+f"rc_{a}.png")
+        frame(float(a)).save(SCR+f"rc{N}_{a}.png")
     sys.exit()
 au=Audio(DUR)
 au.pad([130.8,196,261.6,329.6],0,DUR,0.045)
