@@ -115,12 +115,14 @@
         "relaxing",
         "oddly satisfying"
       ],
-      "uploaded": false,
-      "video_id": null,
-      "publish_at": null,
+      "uploaded": true,
+      "video_id": "aK551hqqK3M",
+      "publish_at": "public on upload 2026-12-12",
       "playlist": "PLEruTVKhdq3Q",
       "type": "long",
-      "thumbnail": "marble_tournament_thumbnail.png"
+      "thumbnail": "marble_tournament_thumbnail.png",
+      "added_to_playlist": true,
+      "thumbnail_set": true
     },
     {
       "file": "asmr_pink_vs_everyone.mp4",
@@ -174,11 +176,12 @@
         "butterfly effect"
       ],
       "uploaded": true,
-      "video_id": null,
+      "video_id": "iL7DzZMaPko",
       "publish_at": "pozy scheduled 2026-12-11",
       "playlist": "PLWjdVtDelU5E",
       "via": "pozy",
-      "pozy_post_id": "6b1c22474d9138f61174d964"
+      "pozy_post_id": "6b1c22474d9138f61174d964",
+      "added_to_playlist": true
     },
     {
       "file": "asmr_race4b.mp4",
@@ -455,8 +458,10 @@
       {
         "file": "ball_escape100.mp4",
         "caption": "Guess how many bounces it takes to escape 100 rings 👀 Some gaps line up... Comment your guess BEFORE it ends 👇\n\n#satisfying #physics #ballescape #oddlysatisfying #asmr",
-        "posted": false,
-        "ai_label": false
+        "posted": true,
+        "ai_label": false,
+        "media_id": "17882660238567257",
+        "posted_on": "2026-12-12"
       },
       {
         "file": "asmr_pink_vs_everyone.mp4",
