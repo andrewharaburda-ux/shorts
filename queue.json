@@ -241,6 +241,22 @@
       "playlist": "PLWjdVtDelU5E"
     },
     {
+      "file": "anim_lissajous100.mp4",
+      "title": "100 Curves Drawn at Once #shorts",
+      "description": "100 curves drawn at the same time. Every one comes from two circles spinning at different speeds.\n\nWhich one's your favorite?\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
+      "tags": [
+        "lissajous",
+        "math art",
+        "satisfying",
+        "mesmerizing",
+        "oddly satisfying",
+        "geometry"
+      ],
+      "publish_at": null,
+      "playlist": "PLWjdVtDelU5E",
+      "uploaded": false
+    },
+    {
       "file": "anim_fourier.mp4",
       "title": "60 Spinning Circles Draw Something Perfect #shorts",
       "description": "60 circles spinning at different speeds. Guess what they draw before the end!\n\n#shorts #satisfying #mathart #math #oddlysatisfying",
@@ -560,6 +576,11 @@
         "caption": "36 curves drawn at the same time. Which one's your favorite? 👇\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #mathart #physics #oddlysatisfying #reels #satisfyingvideos"
       },
       {
+        "file": "anim_lissajous100.mp4",
+        "ai_label": false,
+        "caption": "100 curves drawn at the same time 🤯 Which one's your favorite? 👇 #satisfying #mathart #physics #oddlysatisfying #reels"
+      },
+      {
         "file": "anim_fourier.mp4",
         "caption": "60 spinning circles. Guess what they draw 👀 #satisfying #mathart #physics #oddlysatisfying #reels",
         "posted": false,
@@ -851,6 +872,11 @@
         "sent": true,
         "sent_on": "2026-12-12",
         "pozy_post_id": "6b1d5d406fcded38d37f58fc"
+      },
+      {
+        "file": "anim_lissajous100.mp4",
+        "caption": "100 curves drawn at the same time 🤯 Which one's your favorite? 👇 #satisfying #mathart #physics #oddlysatisfying #fyp",
+        "sent": false
       },
       {
         "file": "anim_fourier.mp4",

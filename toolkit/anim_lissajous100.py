@@ -1,7 +1,7 @@
 import sys; sys.path.insert(0,"/home/user/youtube")
 from asmrlib import *
 SCR="/tmp/claude-0/s/348676788378/scratchpad/"; OUT="/home/user/youtube/shorts/anim_lissajous100.mp4"
-NG=10; CELL=88; R=34; X0=540-(NG+1)*CELL/2+CELL/2; Y0=640
+NG=10; CELL=88; R=34; X0=540-(NG+1)*CELL/2+CELL/2; Y0=555
 DRAW=20.0; DUR=DRAW+4.0; M=1400
 def cx(j): return X0+(j+1)*CELL
 def cy(i): return Y0+(i+1)*CELL
