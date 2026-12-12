@@ -224,6 +224,70 @@
       "pozy_post_id": "6b1d5d48938fbfec21887622"
     },
     {
+      "file": "anim_lissajous.mp4",
+      "title": "36 Curves Drawn at Once #shorts",
+      "description": "36 curves drawn at the same time. Which one's your favorite? 👇\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
+      "tags": [
+        "lissajous",
+        "math art",
+        "satisfying",
+        "mesmerizing",
+        "oddly satisfying",
+        "geometry"
+      ],
+      "uploaded": false,
+      "video_id": null,
+      "publish_at": null,
+      "playlist": "PLWjdVtDelU5E"
+    },
+    {
+      "file": "anim_fourier.mp4",
+      "title": "60 Spinning Circles Draw Something Perfect #shorts",
+      "description": "60 circles spinning at different speeds. Guess what they draw before the end!\n\n#shorts #satisfying #mathart #math #oddlysatisfying",
+      "tags": [
+        "satisfying",
+        "physics simulation",
+        "oddly satisfying",
+        "ASMR"
+      ],
+      "uploaded": false,
+      "video_id": null,
+      "publish_at": null,
+      "playlist": "PLWjdVtDelU5E"
+    },
+    {
+      "file": "anim_spiro2.mp4",
+      "title": "One Pen, Zero Mistakes #shorts",
+      "description": "One pen, one unbroken line. Watch what it draws.\n\n#shorts #satisfying #mathart #oddlysatisfying #spirograph",
+      "tags": [
+        "satisfying",
+        "physics simulation",
+        "oddly satisfying",
+        "ASMR"
+      ],
+      "uploaded": false,
+      "video_id": null,
+      "publish_at": null,
+      "playlist": "PLWjdVtDelU5E"
+    },
+    {
+      "file": "anim_spiro.mp4",
+      "title": "One Line Draws Something Beautiful #shorts",
+      "description": "One line. Never lifts. Watch what it draws ✨\n\n#shorts #satisfying #asmr #physics #oddlysatisfying",
+      "tags": [
+        "spirograph",
+        "satisfying",
+        "art",
+        "ASMR",
+        "oddly satisfying",
+        "math art"
+      ],
+      "uploaded": false,
+      "video_id": null,
+      "publish_at": null,
+      "playlist": "PLWjdVtDelU5E"
+    },
+    {
       "file": "asmr_sort.mp4",
       "title": "Watch a Computer Sort a Rainbow #shorts",
       "description": "100 shuffled rainbow bars, sorted by a computer using merge sort. Each beep is one move. It takes 672 moves to put the rainbow back in order.\n\n#shorts #satisfying #asmr #sorting #coding #oddlysatisfying #algorithm",
@@ -236,23 +300,6 @@
         "coding",
         "computer science",
         "oddly satisfying"
-      ],
-      "uploaded": false,
-      "video_id": null,
-      "publish_at": null,
-      "playlist": "PLWjdVtDelU5E"
-    },
-    {
-      "file": "anim_lissajous.mp4",
-      "title": "36 Curves Drawn at Once #shorts",
-      "description": "36 curves drawn at the same time. Which one's your favorite? 👇\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
-      "tags": [
-        "lissajous",
-        "math art",
-        "satisfying",
-        "mesmerizing",
-        "oddly satisfying",
-        "geometry"
       ],
       "uploaded": false,
       "video_id": null,
@@ -310,23 +357,6 @@
       "video_id": null,
       "publish_at": null,
       "playlist": "PLEruTVKhdq3Q"
-    },
-    {
-      "file": "anim_spiro.mp4",
-      "title": "One Line Draws Something Beautiful #shorts",
-      "description": "One line. Never lifts. Watch what it draws ✨\n\n#shorts #satisfying #asmr #physics #oddlysatisfying",
-      "tags": [
-        "spirograph",
-        "satisfying",
-        "art",
-        "ASMR",
-        "oddly satisfying",
-        "math art"
-      ],
-      "uploaded": false,
-      "video_id": null,
-      "publish_at": null,
-      "playlist": "PLWjdVtDelU5E"
     },
     {
       "file": "asmr_colors3.mp4",
@@ -434,21 +464,6 @@
       "playlist": "PLEruTVKhdq3Q"
     },
     {
-      "file": "anim_fourier.mp4",
-      "title": "60 Spinning Circles Draw Something Perfect #shorts",
-      "description": "60 circles spinning at different speeds. Guess what they draw before the end!\n\n#shorts #satisfying #mathart #math #oddlysatisfying",
-      "tags": [
-        "satisfying",
-        "physics simulation",
-        "oddly satisfying",
-        "ASMR"
-      ],
-      "uploaded": false,
-      "video_id": null,
-      "publish_at": null,
-      "playlist": "PLWjdVtDelU5E"
-    },
-    {
       "file": "ball_rings50_s25.mp4",
       "title": "Guess How Many Bounces to Escape 50 Rings #shorts",
       "description": "A ball trapped inside 50 spinning rings. Guess how many bounces it takes to escape and comment before the end!\n\n#shorts #satisfying #physics #ballescape #oddlysatisfying",
@@ -477,21 +492,6 @@
       "video_id": null,
       "publish_at": null,
       "playlist": "PLEruTVKhdq3Q"
-    },
-    {
-      "file": "anim_spiro2.mp4",
-      "title": "One Pen, Zero Mistakes #shorts",
-      "description": "One pen, one unbroken line. Watch what it draws.\n\n#shorts #satisfying #mathart #oddlysatisfying #spirograph",
-      "tags": [
-        "satisfying",
-        "physics simulation",
-        "oddly satisfying",
-        "ASMR"
-      ],
-      "uploaded": false,
-      "video_id": null,
-      "publish_at": null,
-      "playlist": "PLWjdVtDelU5E"
     }
   ],
   "playlists": {
@@ -552,6 +552,30 @@
         "ai_label": false,
         "media_id": "17882660238567257",
         "posted_on": "2026-12-12"
+      },
+      {
+        "file": "anim_lissajous.mp4",
+        "ai_label": false,
+        "posted": false,
+        "caption": "36 curves drawn at the same time. Which one's your favorite? 👇\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #mathart #physics #oddlysatisfying #reels #satisfyingvideos"
+      },
+      {
+        "file": "anim_fourier.mp4",
+        "caption": "60 spinning circles. Guess what they draw 👀 #satisfying #mathart #physics #oddlysatisfying #reels",
+        "posted": false,
+        "ai_label": false
+      },
+      {
+        "file": "anim_spiro2.mp4",
+        "caption": "One pen. Zero mistakes. Watch it draw ✨ #satisfying #mathart #physics #oddlysatisfying #reels",
+        "posted": false,
+        "ai_label": false
+      },
+      {
+        "file": "anim_spiro.mp4",
+        "ai_label": false,
+        "posted": false,
+        "caption": "One line. Never lifts. Watch what it draws ✨\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #oddlysatisfying #reels #satisfyingvideos"
       },
       {
         "file": "ball_rings100_s8.mp4",
@@ -626,12 +650,6 @@
         "caption": "Wait for the end 🤯 16 pendulums, one perfect moment\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #oddlysatisfying #reels #satisfyingvideos"
       },
       {
-        "file": "anim_lissajous.mp4",
-        "ai_label": false,
-        "posted": false,
-        "caption": "36 curves drawn at the same time. Which one's your favorite? 👇\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #mathart #physics #oddlysatisfying #reels #satisfyingvideos"
-      },
-      {
         "file": "anim_multiply.mp4",
         "ai_label": false,
         "posted": false,
@@ -642,12 +660,6 @@
         "caption": "One ball. Fifteen spinning rings. Every ring has a tiny gap, and the ball has to find each one. How fast do you think it gets out?\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #oddlysatisfying #ballescape #reels #satisfyingvideos",
         "ai_label": false,
         "posted": false
-      },
-      {
-        "file": "anim_spiro.mp4",
-        "ai_label": false,
-        "posted": false,
-        "caption": "One line. Never lifts. Watch what it draws ✨\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #physics #oddlysatisfying #reels #satisfyingvideos"
       },
       {
         "file": "asmr_sort.mp4",
@@ -672,18 +684,6 @@
         "caption": "1,000 balls fall through pegs. Every bounce is random, but together they always build the same bell curve. This is the Galton board.\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #math #galtonboard #oddlysatisfying #reels #satisfyingvideos",
         "ai_label": false,
         "posted": false
-      },
-      {
-        "file": "anim_fourier.mp4",
-        "caption": "60 spinning circles. Guess what they draw 👀 #satisfying #mathart #physics #oddlysatisfying #reels",
-        "posted": false,
-        "ai_label": false
-      },
-      {
-        "file": "anim_spiro2.mp4",
-        "caption": "One pen. Zero mistakes. Watch it draw ✨ #satisfying #mathart #physics #oddlysatisfying #reels",
-        "posted": false,
-        "ai_label": false
       }
     ]
   },
@@ -853,18 +853,23 @@
         "pozy_post_id": "6b1d5d406fcded38d37f58fc"
       },
       {
+        "file": "anim_fourier.mp4",
+        "caption": "60 spinning circles. Guess what they draw 👀 #satisfying #mathart #physics #oddlysatisfying #fyp",
+        "sent": false
+      },
+      {
         "file": "ball_rings100_s8.mp4",
         "caption": "Guess how many bounces to escape 100 rings 👀 Comment BEFORE it ends 👇 #satisfying #physics #ballescape #oddlysatisfying #fyp",
         "sent": false
       },
       {
-        "file": "asmr_pink_vs_gold.mp4",
-        "caption": "Pink has a NEW rival 😤 Pink vs Gold. Pick one 👇 #satisfying #asmr #physics #ballrace #fyp",
+        "file": "anim_spiro2.mp4",
+        "caption": "One pen. Zero mistakes. Watch it draw ✨ #satisfying #mathart #physics #oddlysatisfying #fyp",
         "sent": false
       },
       {
-        "file": "anim_fourier.mp4",
-        "caption": "60 spinning circles. Guess what they draw 👀 #satisfying #mathart #physics #oddlysatisfying #fyp",
+        "file": "asmr_pink_vs_gold.mp4",
+        "caption": "Pink has a NEW rival 😤 Pink vs Gold. Pick one 👇 #satisfying #asmr #physics #ballrace #fyp",
         "sent": false
       },
       {
@@ -875,11 +880,6 @@
       {
         "file": "asmr_race7.mp4",
         "caption": "ONE CHANCE. Lock in your color 🔴🟢🔵🟠 #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
-        "sent": false
-      },
-      {
-        "file": "anim_spiro2.mp4",
-        "caption": "One pen. Zero mistakes. Watch it draw ✨ #satisfying #mathart #physics #oddlysatisfying #fyp",
         "sent": false
       }
     ]
