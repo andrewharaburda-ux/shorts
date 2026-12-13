@@ -1,7 +1,8 @@
 """Original synth track generator (no samples): 117 BPM, F# minor, quiet build then a drop."""
 import numpy as np
 SR=44100
-def note(n): return 440.0*2**((n-69)/12)
+TR=0
+def note(n): return 440.0*2**((n+TR-69)/12)
 def env(n,a,d,s,r,sl):
     e=np.full(n,float(s)); ai,di,ri=int(a*SR),int(d*SR),int(r*SR)
     if ai: e[:ai]=np.linspace(0,1,ai)
@@ -16,7 +17,8 @@ def saw(f,ts,det=(0,)):
 def lp(x,k):
     if k<=1: return x
     return np.convolve(x,np.ones(k)/k,mode="same")
-def song(dur,drop_t=None,bpm=117,seed=1,end_t=None):
+def song(dur,drop_t=None,bpm=117,seed=1,end_t=None,tr=0):
+    global TR; TR=tr
     rng=np.random.default_rng(seed)
     N=int(dur*SR); mix=np.zeros(N); side=np.ones(N)
     B=60/bpm; bar=4*B

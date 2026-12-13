@@ -3,7 +3,9 @@ import numpy as np
 from shortlib import *
 from PIL import Image, ImageDraw
 SCR="/tmp/claude-0/s/348676788378/scratchpad/"
-OUT="/home/user/youtube/shorts/ball_moire2.mp4"
+OUT=sys.argv[sys.argv.index("--out")+1] if "--out" in sys.argv else "/home/user/youtube/shorts/ball_moire2.mp4"
+TINT=tuple(int(v) for v in sys.argv[sys.argv.index("--tint")+1].split(",")) if "--tint" in sys.argv else (226,226,230)
+TR=int(sys.argv[sys.argv.index("--tr")+1]) if "--tr" in sys.argv else 0
 CX,CY=W/2,H/2+40
 R=200; SP=8; LW=3; BR=12; G=1.85; V=1500.0; TEND=27.0; RMAX=1150
 SEED=int(sys.argv[sys.argv.index("--seed")+1]) if "--seed" in sys.argv else 8
@@ -117,7 +119,7 @@ def frame(t):
             if rr>RMAX: break
             if rr<R-0.5: continue
             r0=math.degrees(rot(k,t)); inner=(k==k0)
-            dr.arc((CX-rr,CY-rr,CX+rr,CY+rr),r0+math.degrees(G),r0+360,fill=(245,245,245,255) if inner else (226,226,230,255),width=5 if inner else LW)
+            dr.arc((CX-rr,CY-rr,CX+rr,CY+rr),r0+math.degrees(G),r0+360,fill=(245,245,245,255) if inner else TINT+(255,),width=5 if inner else LW)
         c.alpha_composite(ORB,(int(CX-R),int(CY-R)))
     else:
         k=t-S; rr=R+(BIGR-R)*eout(k/0.5)
@@ -136,10 +138,10 @@ def frame(t):
     dr.ellipse((bx-BR,by-BR,bx+BR,by+BR),fill=(255,255,255,255))
     return c.convert("RGB")
 if "--still" in sys.argv:
-    for s_ in sys.argv[sys.argv.index("--still")+1:]: frame(float(s_)).save(SCR+f"m2_{s_}.png")
+    for s_ in sys.argv[sys.argv.index("--still")+1:]: frame(float(s_)).save(SCR+f"m2_{SEED}_{s_}.png")
     print("N",N,"S",S,"final streak",FINAL_STREAK); sys.exit()
 DROP=10.3
-mus=song(DUR,drop_t=DROP,end_t=S)
+mus=song(DUR,drop_t=DROP,end_t=S,tr=TR)
 tk=np.zeros_like(mus)
 for b in bounces:
     i=int(b*SR); n=int(0.06*SR); ts=np.arange(n)/SR

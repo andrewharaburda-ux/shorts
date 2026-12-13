@@ -278,6 +278,105 @@
    "pozy_post_id": "6b1eb7461fbb49a0e038d413"
   },
   {
+   "file": "ball_moire2.mp4",
+   "title": "6,382 Rings. One Ball. 🤯 #shorts",
+   "uploaded": true,
+   "via": "pozy",
+   "video_id": "_uhSdXC9_4g",
+   "playlist": "PLEruTVKhdq3Q",
+   "publish_at": "public on upload 2026-12-12"
+  },
+  {
+   "file": "anim_lissajous144.mp4",
+   "title": "144 Curves Drawn at Once #shorts",
+   "description": "144 curves drawn at the same time 🤯 Which one's your favorite? 👇\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
+   "tags": [
+    "lissajous",
+    "math art",
+    "satisfying",
+    "mesmerizing",
+    "oddly satisfying",
+    "geometry"
+   ],
+   "uploaded": false,
+   "playlist": "PLWjdVtDelU5E"
+  },
+  {
+   "file": "ring_moire_s14.mp4",
+   "title": "4,604 Rings. One Ball. 🤯 #shorts",
+   "description": "One ball vs 4,604 spinning rings. When the gaps line up it tears through hundreds at once.\n\n#shorts #satisfying #asmr #physics #ballescape #oddlysatisfying",
+   "tags": [
+    "satisfying",
+    "ball escape",
+    "rings",
+    "physics simulation",
+    "oddly satisfying",
+    "ASMR"
+   ],
+   "uploaded": false,
+   "playlist": "PLEruTVKhdq3Q"
+  },
+  {
+   "file": "anim_lissajous49.mp4",
+   "title": "49 Curves Drawn at Once #shorts",
+   "description": "49 curves drawn at the same time 🤯 Which one's your favorite? 👇\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
+   "tags": [
+    "lissajous",
+    "math art",
+    "satisfying",
+    "mesmerizing",
+    "oddly satisfying",
+    "geometry"
+   ],
+   "uploaded": false,
+   "playlist": "PLWjdVtDelU5E"
+  },
+  {
+   "file": "ring_moire_gold.mp4",
+   "title": "3,985 Rings. One Ball. 🤯 #shorts",
+   "description": "One ball vs 3,985 spinning rings. When the gaps line up it tears through hundreds at once.\n\n#shorts #satisfying #asmr #physics #ballescape #oddlysatisfying",
+   "tags": [
+    "satisfying",
+    "ball escape",
+    "rings",
+    "physics simulation",
+    "oddly satisfying",
+    "ASMR"
+   ],
+   "uploaded": false,
+   "playlist": "PLEruTVKhdq3Q"
+  },
+  {
+   "file": "anim_lissajous64.mp4",
+   "title": "64 Curves Drawn at Once #shorts",
+   "description": "64 curves drawn at the same time 🤯 Which one's your favorite? 👇\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
+   "tags": [
+    "lissajous",
+    "math art",
+    "satisfying",
+    "mesmerizing",
+    "oddly satisfying",
+    "geometry"
+   ],
+   "uploaded": false,
+   "playlist": "PLWjdVtDelU5E"
+  },
+  {
+   "file": "ring_moire_cyan.mp4",
+   "title": "3,722 Rings. One Ball. 🤯 #shorts",
+   "description": "One ball vs 3,722 spinning rings. When the gaps line up it tears through hundreds at once.\n\n#shorts #satisfying #asmr #physics #ballescape #oddlysatisfying",
+   "tags": [
+    "satisfying",
+    "ball escape",
+    "rings",
+    "physics simulation",
+    "oddly satisfying",
+    "ASMR"
+   ],
+   "uploaded": false,
+   "playlist": "PLEruTVKhdq3Q"
+  },
+  {
    "file": "anim_spiro2.mp4",
    "title": "One Pen, Zero Mistakes #shorts",
    "description": "One pen, one unbroken line. Watch what it draws.\n\n#shorts #satisfying #mathart #oddlysatisfying #spirograph",
@@ -514,15 +613,6 @@
    "video_id": null,
    "publish_at": null,
    "playlist": "PLEruTVKhdq3Q"
-  },
-  {
-   "file": "ball_moire2.mp4",
-   "title": "6,382 Rings. One Ball. 🤯 #shorts",
-   "uploaded": true,
-   "via": "pozy",
-   "video_id": "_uhSdXC9_4g",
-   "playlist": "PLEruTVKhdq3Q",
-   "publish_at": "public on upload 2026-12-12"
   }
  ],
  "playlists": {
@@ -535,6 +625,24 @@
    {
     "file": "ball_moire2.mp4",
     "caption": "6,382 rings. One ball. Wait for the streaks 🤯\n\n#satisfying #asmr #physics #ballescape #oddlysatisfying #reels",
+    "posted": false,
+    "ai_label": false
+   },
+   {
+    "file": "ring_moire_s14.mp4",
+    "caption": "4,604 rings. One ball. Wait for the streaks 🤯\n\n#satisfying #asmr #physics #ballescape #oddlysatisfying #reels",
+    "posted": false,
+    "ai_label": false
+   },
+   {
+    "file": "ring_moire_gold.mp4",
+    "caption": "3,985 rings. One ball. Wait for the streaks 🤯\n\n#satisfying #asmr #physics #ballescape #oddlysatisfying #reels",
+    "posted": false,
+    "ai_label": false
+   },
+   {
+    "file": "ring_moire_cyan.mp4",
+    "caption": "3,722 rings. One ball. Wait for the streaks 🤯\n\n#satisfying #asmr #physics #ballescape #oddlysatisfying #reels",
     "posted": false,
     "ai_label": false
    },
@@ -726,6 +834,24 @@
     "caption": "1,000 balls fall through pegs. Every bounce is random, but together they always build the same bell curve. This is the Galton board.\n\nMore every day on YouTube: Satisfying Physics (link in bio) ▶️\n\n#satisfying #asmr #math #galtonboard #oddlysatisfying #reels #satisfyingvideos",
     "ai_label": false,
     "posted": false
+   },
+   {
+    "file": "anim_lissajous144.mp4",
+    "caption": "144 curves drawn at the same time 🤯 Which one's your favorite? 👇\n\n#satisfying #mathart #physics #oddlysatisfying #reels",
+    "posted": false,
+    "ai_label": false
+   },
+   {
+    "file": "anim_lissajous49.mp4",
+    "caption": "49 curves drawn at the same time 🤯 Which one's your favorite? 👇\n\n#satisfying #mathart #physics #oddlysatisfying #reels",
+    "posted": false,
+    "ai_label": false
+   },
+   {
+    "file": "anim_lissajous64.mp4",
+    "caption": "64 curves drawn at the same time 🤯 Which one's your favorite? 👇\n\n#satisfying #mathart #physics #oddlysatisfying #reels",
+    "posted": false,
+    "ai_label": false
    }
   ]
  },
@@ -947,6 +1073,36 @@
     "sent": true,
     "sent_on": "2026-12-12",
     "pozy_post_id": "6b1e2d32f5c562073e6b1035"
+   },
+   {
+    "file": "ring_moire_s14.mp4",
+    "caption": "4,604 rings. One ball. Wait for the streaks 🤯 #satisfying #asmr #physics #ballescape #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "anim_lissajous144.mp4",
+    "caption": "144 curves drawn at the same time 🤯 Which one's your favorite? 👇 #satisfying #mathart #physics #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "ring_moire_gold.mp4",
+    "caption": "3,985 rings. One ball. Wait for the streaks 🤯 #satisfying #asmr #physics #ballescape #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "anim_lissajous49.mp4",
+    "caption": "49 curves drawn at the same time 🤯 Which one's your favorite? 👇 #satisfying #mathart #physics #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "ring_moire_cyan.mp4",
+    "caption": "3,722 rings. One ball. Wait for the streaks 🤯 #satisfying #asmr #physics #ballescape #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "anim_lissajous64.mp4",
+    "caption": "64 curves drawn at the same time 🤯 Which one's your favorite? 👇 #satisfying #mathart #physics #oddlysatisfying #fyp",
+    "sent": false
    }
   ]
  },
