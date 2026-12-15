@@ -352,8 +352,11 @@
         "coding",
         "oddly satisfying"
       ],
-      "uploaded": false,
-      "playlist": "PLWjdVtDelU5E"
+      "uploaded": true,
+      "playlist": "PLWjdVtDelU5E",
+      "via": "pozy",
+      "pozy_post_id": "6b2151cbb105efed63b86072",
+      "publish_at": "pozy scheduled 2026-12-15"
     },
     {
       "file": "ball_rings50_s39.mp4",
@@ -367,8 +370,11 @@
         "guess",
         "oddly satisfying"
       ],
-      "uploaded": false,
-      "playlist": "PLEruTVKhdq3Q"
+      "uploaded": true,
+      "playlist": "PLEruTVKhdq3Q",
+      "via": "pozy",
+      "pozy_post_id": "6b2151cdb105efed63b86081",
+      "publish_at": "pozy scheduled 2026-12-15"
     },
     {
       "file": "asmr_pink_vs_teal.mp4",
@@ -382,8 +388,11 @@
         "physics simulation",
         "1v1"
       ],
-      "uploaded": false,
-      "playlist": "PLEruTVKhdq3Q"
+      "uploaded": true,
+      "playlist": "PLEruTVKhdq3Q",
+      "via": "pozy",
+      "pozy_post_id": "6b2151cef5fba76df1c24c54",
+      "publish_at": "pozy scheduled 2026-12-15"
     },
     {
       "file": "asmr_sort_radix.mp4",
@@ -1249,32 +1258,44 @@
       {
         "file": "anim_lissajous64.mp4",
         "caption": "64 curves drawn at the same time 🤯 Which one's your favorite? 👇 #satisfying #mathart #physics #oddlysatisfying #fyp",
-        "sent": false
+        "sent": true,
+        "sent_on": "2026-12-15",
+        "pozy_post_id": "6b2151d0b105efed63b8609c"
       },
       {
         "file": "ball_rings50_s39.mp4",
         "caption": "50 rings. One ball. Guess the bounces BEFORE it ends 👇 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-        "sent": false
+        "sent": true,
+        "sent_on": "2026-12-15",
+        "pozy_post_id": "6b2151d258730e418a941f47"
       },
       {
         "file": "asmr_race8.mp4",
         "caption": "PICK FAST 🟣🟢🟡⚪ Which color escapes first? #satisfying #asmr #physics #ballrace #oddlysatisfying #fyp",
-        "sent": false
+        "sent": true,
+        "sent_on": "2026-12-15",
+        "pozy_post_id": "6b2151d358730e418a941f55"
       },
       {
         "file": "asmr_sort_heap.mp4",
         "caption": "Heap sort untangling a rainbow 🌈 One beep per move #satisfying #asmr #coding #sorting #oddlysatisfying #fyp",
-        "sent": false
+        "sent": true,
+        "sent_on": "2026-12-15",
+        "pozy_post_id": "6b2151d558730e418a941f66"
       },
       {
         "file": "ball_rings50_s32.mp4",
         "caption": "How many bounces to break 50 rings? Comment your guess 👇 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-        "sent": false
+        "sent": true,
+        "sent_on": "2026-12-15",
+        "pozy_post_id": "6b2151d7f5fba76df1c24c73"
       },
       {
         "file": "asmr_pink_vs_teal.mp4",
         "caption": "Pink's next challenger: TEAL 😤 Pick one 👇 #satisfying #asmr #physics #ballrace #fyp",
-        "sent": false
+        "sent": true,
+        "sent_on": "2026-12-15",
+        "pozy_post_id": "6b2151d958730e418a941f7f"
       },
       {
         "file": "asmr_sort_radix.mp4",
