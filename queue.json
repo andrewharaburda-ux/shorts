@@ -395,6 +395,19 @@
       "publish_at": "pozy scheduled 2026-12-15"
     },
     {
+      "file": "asmr_sort_comb.mp4",
+      "title": "You Asked for Comb Sort 🌈 #shorts",
+      "description": "You picked this one in the comments: comb sort untangling 100 rainbow bars, one beep per move. Which sort should we do next?\n\n#shorts #satisfying #asmr #coding #sorting #oddlysatisfying",
+      "tags": [
+        "shorts",
+        "satisfying",
+        "sorting",
+        "asmr"
+      ],
+      "uploaded": false,
+      "playlist": "PLWjdVtDelU5E"
+    },
+    {
       "file": "anim_lissajous196.mp4",
       "title": "196 Curves Drawn at the Same Time 🤯 #shorts",
       "description": "196 curves drawn at once. Every one comes from two circles spinning at different speeds. Which one's your favorite?\n\n#shorts #satisfying #mathart #physics #oddlysatisfying",
@@ -809,6 +822,12 @@
       {
         "file": "ball_moire2.mp4",
         "caption": "6,382 rings. One ball. Wait for the streaks 🤯\n\n#satisfying #asmr #physics #ballescape #oddlysatisfying #reels",
+        "posted": false,
+        "ai_label": false
+      },
+      {
+        "file": "asmr_sort_comb.mp4",
+        "caption": "You picked this: COMB SORT 🌈 Which sort should we do next? 👇\n\n#satisfying #asmr #coding #sorting #oddlysatisfying",
         "posted": false,
         "ai_label": false
       },
@@ -1408,6 +1427,11 @@
         "sent": true,
         "sent_on": "2026-12-15",
         "pozy_post_id": "6b2151d958730e418a941f7f"
+      },
+      {
+        "file": "asmr_sort_comb.mp4",
+        "caption": "You picked this: COMB SORT 🌈 Which sort should we do next? 👇 #satisfying #asmr #coding #sorting #oddlysatisfying #fyp",
+        "sent": false
       },
       {
         "file": "asmr_sort_radix.mp4",

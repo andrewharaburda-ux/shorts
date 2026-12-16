@@ -6,7 +6,7 @@ rnd=random.Random(4); arr=list(range(N)); rnd.shuffle(arr)
 OPS=[]  # (index, value) writes, plus snapshots
 a=arr[:]
 ALGO=sys.argv[sys.argv.index("--algo")+1] if "--algo" in sys.argv else "heap"
-LABEL={"heap":"Heap sort","radix":"Radix sort","shell":"Shell sort","cocktail":"Cocktail shaker sort"}[ALGO]
+LABEL={"heap":"Heap sort","radix":"Radix sort","shell":"Shell sort","cocktail":"Cocktail shaker sort","comb":"Comb sort"}[ALGO]
 OUT=f"/home/user/youtube/shorts/asmr_sort_{ALGO}.mp4"
 def wr(k,v): a[k]=v; OPS.append((k,v))
 def sw(i,j):
@@ -46,8 +46,15 @@ elif ALGO=="cocktail":
         for i in range(hi,lo,-1):
             if a[i-1]>a[i]: sw(i,i-1)
         lo+=1
+elif ALGO=="comb":
+    gap=N; done=False
+    while not done:
+        gap=max(1,int(gap/1.3)); done=(gap==1)
+        for i in range(N-gap):
+            if a[i]>a[i+gap]: sw(i,i+gap); done=False
 assert a==sorted(a)
 print("writes",len(OPS))
+H1,H2=("You asked for","COMB SORT") if ALGO=="comb" else ("Watch a computer","sort a rainbow")
 SWEEP=2.5; DUR=HOOK+SORT_T+SWEEP+3.0
 STATES=[arr[:]]; cur=arr[:]
 for k,v in OPS: cur[k]=v; STATES.append(cur[:])
@@ -66,8 +73,8 @@ def frame(t):
     c.alpha_composite(L)
     if t<HOOK+0.4:
         aa=fade(t,0.1,HOOK+0.4,0.3,0.3)
-        put(c,text_img("Watch a computer",FB,76,WHITE),W/2,380,1,aa)
-        put(c,text_img("sort a rainbow",FB,96,GOLD),W/2,480,1,aa)
+        put(c,text_img(H1,FB,76,WHITE),W/2,380,1,aa)
+        put(c,text_img(H2,FB,96,GOLD),W/2,480,1,aa)
     elif t<HOOK+SORT_T:
         put(c,text_img(f"{n} moves",FB,64,WHITE),W/2,420,1,clamp((t-HOOK-0.4)/0.3))
         put(c,text_img(LABEL,FS,44,GRAY),W/2,500,1,clamp((t-HOOK-0.4)/0.3))
