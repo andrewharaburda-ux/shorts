@@ -909,8 +909,10 @@
    {
     "file": "ball_moire2.mp4",
     "caption": "6,382 rings. One ball. Wait for the streaks 🤯\n\n#satisfying #asmr #physics #ballescape #oddlysatisfying #reels",
-    "posted": false,
-    "ai_label": false
+    "posted": true,
+    "ai_label": false,
+    "media_id": "18123541112099321",
+    "posted_on": "2026-12-16"
    },
    {
     "file": "asmr_sort_comb.mp4",
@@ -922,7 +924,8 @@
     "file": "ball_rings50_s51.mp4",
     "caption": "50 rings. One ball. Guess the bounces before it escapes 👇\n\n#satisfying #physics #ballescape #oddlysatisfying #reels",
     "posted": false,
-    "ai_label": false
+    "ai_label": false,
+    "note": "create_video_post timed out 2026-12-16, outcome unknown - verify before reposting"
    },
    {
     "file": "asmr_pink_vs_lime.mp4",
