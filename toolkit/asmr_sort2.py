@@ -54,7 +54,7 @@ elif ALGO=="comb":
             if a[i]>a[i+gap]: sw(i,i+gap); done=False
 assert a==sorted(a)
 print("writes",len(OPS))
-H1,H2=("You asked for","COMB SORT") if ALGO=="comb" else ("Watch a computer","sort a rainbow")
+H1,H2=("You asked for",ALGO.upper()+" SORT") if ALGO in ("comb","shell") else ("Watch a computer","sort a rainbow")
 SWEEP=2.5; DUR=HOOK+SORT_T+SWEEP+3.0
 STATES=[arr[:]]; cur=arr[:]
 for k,v in OPS: cur[k]=v; STATES.append(cur[:])
