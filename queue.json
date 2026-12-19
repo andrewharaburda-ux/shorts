@@ -553,10 +553,12 @@
     "oddly satisfying",
     "ball escape"
    ],
-   "uploaded": false,
+   "uploaded": true,
    "video_id": null,
-   "publish_at": null,
-   "playlist": "PLEruTVKhdq3Q"
+   "publish_at": "pozy scheduled 2026-12-19",
+   "playlist": "PLEruTVKhdq3Q",
+   "via": "pozy",
+   "pozy_post_id": "6b2697c8d7986f8b6837f0db"
   },
   {
    "file": "anim_lissajous25.mp4",
@@ -568,10 +570,12 @@
     "math art",
     "oddly satisfying"
    ],
-   "uploaded": false,
+   "uploaded": true,
    "video_id": null,
-   "publish_at": null,
-   "playlist": "PLWjdVtDelU5E"
+   "publish_at": "pozy scheduled 2026-12-19",
+   "playlist": "PLWjdVtDelU5E",
+   "via": "pozy",
+   "pozy_post_id": "6b2697c9ab296fcc6b3c6524"
   },
   {
    "file": "ball_rings50_s91.mp4",
@@ -583,10 +587,12 @@
     "oddly satisfying",
     "ball escape"
    ],
-   "uploaded": false,
+   "uploaded": true,
    "video_id": null,
-   "publish_at": null,
-   "playlist": "PLEruTVKhdq3Q"
+   "publish_at": "pozy scheduled 2026-12-19",
+   "playlist": "PLEruTVKhdq3Q",
+   "via": "pozy",
+   "pozy_post_id": "6b2697cae5fb8b2f5f4e8c11"
   },
   {
    "file": "anim_lissajous36neon.mp4",
@@ -1940,7 +1946,9 @@
    {
     "file": "ball_rings50_s89.mp4",
     "caption": "How many bounces to break 50 rings? Lock in your guess 👇 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-19",
+    "pozy_post_id": "6b2697be3375db558fb24046"
    },
    {
     "file": "anim_lissajous400.mp4",
@@ -1952,17 +1960,23 @@
    {
     "file": "ball_rings50_s97.mp4",
     "caption": "50 rings vs 1 ball 👀 Comment your bounce guess 👇 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-19",
+    "pozy_post_id": "6b2697c23375db558fb2405a"
    },
    {
     "file": "ball_rings50_s100.mp4",
     "caption": "50 rings vs 1 ball 👀 Comment your bounce guess 👇 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-19",
+    "pozy_post_id": "6b2697c5178d02b5f147d9ac"
    },
    {
     "file": "anim_lissajous25.mp4",
     "caption": "Only 25 curves, but watch every one close 🌀 #satisfying #math #lissajous #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-19",
+    "pozy_post_id": "6b2697c03375db558fb24051"
    },
    {
     "file": "ball_rings50_s91.mp4",
@@ -1972,7 +1986,9 @@
    {
     "file": "anim_lissajous36neon.mp4",
     "caption": "36 curves in neon 💜 Which one is your favorite? #satisfying #math #lissajous #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-19",
+    "pozy_post_id": "6b2697c3178d02b5f147d99e"
    },
    {
     "file": "ball_rings50_s127.mp4",
@@ -1982,7 +1998,9 @@
    {
     "file": "anim_lissajous81.mp4",
     "caption": "81 curves drawn at once 🤯 Watch them all lock in #satisfying #math #lissajous #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-19",
+    "pozy_post_id": "6b2697c63375db558fb2406c"
    }
   ]
  },
