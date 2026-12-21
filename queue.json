@@ -655,10 +655,12 @@
     "oddly satisfying",
     "ball escape"
    ],
-   "uploaded": false,
+   "uploaded": true,
    "video_id": null,
-   "publish_at": null,
-   "playlist": "PLEruTVKhdq3Q"
+   "publish_at": "pozy scheduled 2026-12-21",
+   "playlist": "PLEruTVKhdq3Q",
+   "via": "pozy",
+   "pozy_post_id": "6b293ae1eacd138d21561686"
   },
   {
    "file": "anim_lissajous144ocean.mp4",
@@ -670,10 +672,12 @@
     "math art",
     "oddly satisfying"
    ],
-   "uploaded": false,
+   "uploaded": true,
    "video_id": null,
-   "publish_at": null,
-   "playlist": "PLWjdVtDelU5E"
+   "publish_at": "pozy scheduled 2026-12-21",
+   "playlist": "PLWjdVtDelU5E",
+   "via": "pozy",
+   "pozy_post_id": "6b293ae3eacd138d2156168d"
   },
   {
    "file": "ball_rings50_s122.mp4",
@@ -685,10 +689,12 @@
     "oddly satisfying",
     "ball escape"
    ],
-   "uploaded": false,
+   "uploaded": true,
    "video_id": null,
-   "publish_at": null,
-   "playlist": "PLEruTVKhdq3Q"
+   "publish_at": "pozy scheduled 2026-12-21",
+   "playlist": "PLEruTVKhdq3Q",
+   "via": "pozy",
+   "pozy_post_id": "6b293ae5e50976269ccca4e8"
   },
   {
    "file": "anim_lissajous36neon.mp4",
@@ -2299,22 +2305,30 @@
    {
     "file": "ball_rings50_s136.mp4",
     "caption": "50 rings vs 1 ball \ud83d\udc40 Watch for the mega combo. Bounce guess? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-21",
+    "pozy_post_id": "6b293ae7e50976269ccca4f4"
    },
    {
     "file": "ball_rings100_s31.mp4",
     "caption": "100 rings. 1 ball. How many bounces to break out? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-21",
+    "pozy_post_id": "6b293ae639801977fe5454c4"
    },
    {
     "file": "ball_rings50_s200.mp4",
     "caption": "One ball vs 50 spinning rings. Lock in your guess \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-21",
+    "pozy_post_id": "6b293aea7839f9fc880db4b5"
    },
    {
     "file": "ball_rings100_s23.mp4",
     "caption": "100 spinning rings \ud83e\udd2f Guess the bounces before it escapes \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-21",
+    "pozy_post_id": "6b293ae9a5ca307f2f9499e7"
    },
    {
     "file": "ball_rings50_s143.mp4",
