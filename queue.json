@@ -707,8 +707,11 @@
     "oddly satisfying",
     "shorts"
    ],
-   "uploaded": false,
-   "playlist": "PLEruTVKhdq3Q"
+   "uploaded": true,
+   "playlist": "PLEruTVKhdq3Q",
+   "via": "pozy",
+   "pozy_post_id": "6b2a954a6c8ba69a5a440181",
+   "publish_at": "pozy scheduled 2026-12-22 12:30 CT"
   },
   {
    "file": "asmr_pink_vs_red.mp4",
@@ -722,8 +725,11 @@
     "oddly satisfying",
     "shorts"
    ],
-   "uploaded": false,
-   "playlist": "PLEruTVKhdq3Q"
+   "uploaded": true,
+   "playlist": "PLEruTVKhdq3Q",
+   "via": "pozy",
+   "pozy_post_id": "6b2a954b630737c6add10a5c",
+   "publish_at": "pozy scheduled 2026-12-22 16:00 CT"
   },
   {
    "file": "ball_rings150_s85.mp4",
@@ -736,8 +742,11 @@
     "oddly satisfying",
     "shorts"
    ],
-   "uploaded": false,
-   "playlist": "PLEruTVKhdq3Q"
+   "uploaded": true,
+   "playlist": "PLEruTVKhdq3Q",
+   "via": "pozy",
+   "pozy_post_id": "6b2a954ccc36d207d13f4be2",
+   "publish_at": "pozy scheduled 2026-12-22 19:30 CT"
   },
   {
    "file": "ball_rings100_s305.mp4",
@@ -2418,12 +2427,16 @@
    {
     "file": "anim_lissajous144ocean.mp4",
     "caption": "144 ocean curves at once \ud83c\udf0a Watch them lock in #satisfying #math #lissajous #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-22",
+    "pozy_post_id": "6b2a95286c8ba69a5a440109"
    },
    {
     "file": "ball_rings50_s122.mp4",
     "caption": "Guess the bounce count before the last ring breaks \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-22",
+    "pozy_post_id": "6b2a95446e4c21124ada2fd0"
    },
    {
     "file": "ball_rings50_s136.mp4",
@@ -2456,7 +2469,9 @@
    {
     "file": "ball_rings50_s143.mp4",
     "caption": "How many bounces to escape 50 rings? Comment before it ends \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-22",
+    "pozy_post_id": "6b2a95496c8ba69a5a440175"
    },
    {
     "file": "ball_rings50_s178.mp4",
@@ -2466,12 +2481,16 @@
    {
     "file": "ball_rings150_s358.mp4",
     "caption": "150 rings. 1 ball. This is the biggest one yet \ud83d\ude33 Guess the bounces \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-22",
+    "pozy_post_id": "6b2a95211ace1bd686a95746"
    },
    {
     "file": "asmr_pink_vs_red.mp4",
     "caption": "PINK vs RED \ud83d\ude24 The red rival is here. Pick one \ud83d\udc47 #satisfying #asmr #physics #ballrace #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-22",
+    "pozy_post_id": "6b2a95461ace1bd686a957ea"
    },
    {
     "file": "ball_rings150_s85.mp4",
@@ -2481,7 +2500,9 @@
    {
     "file": "ball_rings100_s305.mp4",
     "caption": "100 neon rings. How many bounces to break out? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-22",
+    "pozy_post_id": "6b2a95471ace1bd686a957ef"
    },
    {
     "file": "ball_rings150_s183.mp4",
