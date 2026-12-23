@@ -777,7 +777,10 @@
     "shorts"
    ],
    "playlist": "PLWjdVtDelU5E",
-   "uploaded": false
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b2bddc1ff420b5a992dbf07",
+   "publish_at": "pozy scheduled 2026-12-23 16:00 CT"
   },
   {
    "file": "ball_rings150_s183.mp4",
@@ -790,8 +793,11 @@
     "oddly satisfying",
     "shorts"
    ],
-   "uploaded": false,
-   "playlist": "PLEruTVKhdq3Q"
+   "uploaded": true,
+   "playlist": "PLEruTVKhdq3Q",
+   "via": "pozy",
+   "pozy_post_id": "6b2bddc37a9b2a79d9fd82c3",
+   "publish_at": "pozy scheduled 2026-12-23 19:30 CT"
   },
   {
    "file": "anim_lissajous36mint.mp4",
@@ -2664,32 +2670,44 @@
    {
     "file": "ball_rings100_s410.mp4",
     "caption": "100 rings vs 1 ball \ud83d\udd25 Watch the combos stack. Bounce guess? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-23",
+    "pozy_post_id": "6b2bddb47a9b2a79d9fd8278"
    },
    {
     "file": "anim_lissajous36grid.mp4",
     "caption": "36 curves, one grid \ud83c\udfaf Comment your favorite square (like C4) \ud83d\udc47 #satisfying #math #lissajous #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-23",
+    "pozy_post_id": "6b2bddb81e612809062f88ab"
    },
    {
     "file": "ball_rings150_s418.mp4",
     "caption": "150 rings. 1 ball. Can you call the bounce count? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-23",
+    "pozy_post_id": "6b2bddb972e391c678288e72"
    },
    {
     "file": "ball_rings100_s457.mp4",
     "caption": "100 cyan rings, 1 ball \ud83c\udf00 Lock in your bounce guess \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-23",
+    "pozy_post_id": "6b2bddbb7a9b2a79d9fd82a4"
    },
    {
     "file": "anim_lissajous36mint.mp4",
     "caption": "Pick a square, any square \ud83c\udf3f Which one won? Comment it (like B5) \ud83d\udc47 #satisfying #math #lissajous #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-23",
+    "pozy_post_id": "6b2bddbd1e612809062f88d3"
    },
    {
     "file": "ball_rings150_s183.mp4",
     "caption": "150 rings stacked tight \ud83d\ude2e\u200d\ud83d\udca8 Lock in your bounce guess \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-23",
+    "pozy_post_id": "6b2bddbeff420b5a992dbeee"
    },
    {
     "file": "asmr_pink_vs_indigo.mp4",
