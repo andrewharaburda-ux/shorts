@@ -1483,8 +1483,10 @@
    {
     "file": "asmr_pink_vs_red.mp4",
     "caption": "PINK vs RED \ud83d\ude24 The red rival is here. Pick one \ud83d\udc47 #satisfying #asmr #physics #ballrace #reels",
-    "posted": false,
-    "ai_label": false
+    "posted": true,
+    "ai_label": false,
+    "media_id": "17935266906221054",
+    "posted_on": "2026-12-22"
    },
    {
     "file": "ball_rings150_s85.mp4",
