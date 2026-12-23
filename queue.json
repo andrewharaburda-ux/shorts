@@ -766,6 +766,20 @@
    "playlist": "PLEruTVKhdq3Q"
   },
   {
+   "file": "anim_lissajous36grid.mp4",
+   "title": "36 Curves: Pick Your Favorite Square \ud83c\udfaf #shorts",
+   "description": "36 Lissajous curves drawn at once. Comment your favorite square (like C4)!\n\nEvery curve is a Lissajous figure: the column sets one frequency, the row sets the other.\n\n#shorts #satisfying #math #lissajous #oddlysatisfying",
+   "tags": [
+    "satisfying",
+    "math",
+    "lissajous",
+    "oddly satisfying",
+    "shorts"
+   ],
+   "playlist": "PLWjdVtDelU5E",
+   "uploaded": false
+  },
+  {
    "file": "ball_rings150_s183.mp4",
    "title": "Guess The Bounces To Escape 150 Rings \ud83d\udc40 #shorts",
    "description": "One ball, 150 spinning rings. Comment your bounce guess before it escapes!\n\n#shorts #satisfying #physics #ballescape #oddlysatisfying",
@@ -778,6 +792,20 @@
    ],
    "uploaded": false,
    "playlist": "PLEruTVKhdq3Q"
+  },
+  {
+   "file": "anim_lissajous36mint.mp4",
+   "title": "Which Square Wins? 36 Curves \ud83c\udf3f #shorts",
+   "description": "36 Lissajous curves drawn at once. Comment your favorite square (like C4)!\n\nEvery curve is a Lissajous figure: the column sets one frequency, the row sets the other.\n\n#shorts #satisfying #math #lissajous #oddlysatisfying",
+   "tags": [
+    "satisfying",
+    "math",
+    "lissajous",
+    "oddly satisfying",
+    "shorts"
+   ],
+   "playlist": "PLWjdVtDelU5E",
+   "uploaded": false
   },
   {
    "file": "ball_rings50_s328.mp4",
@@ -1491,6 +1519,18 @@
    {
     "file": "ball_rings150_s85.mp4",
     "caption": "150 spinning rings vs 1 ball \ud83e\udd2f Watch for the mega combo. Bounce guess? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #reels",
+    "posted": false,
+    "ai_label": false
+   },
+   {
+    "file": "anim_lissajous36mint.mp4",
+    "caption": "Pick a square, any square \ud83c\udf3f Which one won? Comment it (like B5) \ud83d\udc47 #satisfying #math #lissajous #oddlysatisfying #reels",
+    "posted": false,
+    "ai_label": false
+   },
+   {
+    "file": "anim_lissajous36grid.mp4",
+    "caption": "36 curves, one grid \ud83c\udfaf Comment your favorite square (like C4) \ud83d\udc47 #satisfying #math #lissajous #oddlysatisfying #reels",
     "posted": false,
     "ai_label": false
    },
@@ -2601,11 +2641,6 @@
     "pozy_post_id": "6b2a95496c8ba69a5a440175"
    },
    {
-    "file": "ball_rings50_s178.mp4",
-    "caption": "50 rings, 1 ball, watch them shatter \ud83d\udca5 Bounce guess? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
-   },
-   {
     "file": "ball_rings150_s358.mp4",
     "caption": "150 rings. 1 ball. This is the biggest one yet \ud83d\ude33 Guess the bounces \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
     "sent": true,
@@ -2620,11 +2655,6 @@
     "pozy_post_id": "6b2a95461ace1bd686a957ea"
    },
    {
-    "file": "ball_rings150_s85.mp4",
-    "caption": "150 spinning rings vs 1 ball \ud83e\udd2f Watch for the mega combo. Bounce guess? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
-   },
-   {
     "file": "ball_rings100_s305.mp4",
     "caption": "100 neon rings. How many bounces to break out? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
     "sent": true,
@@ -2632,23 +2662,13 @@
     "pozy_post_id": "6b2a95471ace1bd686a957ef"
    },
    {
-    "file": "ball_rings150_s183.mp4",
-    "caption": "150 rings stacked tight \ud83d\ude2e\u200d\ud83d\udca8 Lock in your bounce guess \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
-   },
-   {
-    "file": "ball_rings50_s328.mp4",
-    "caption": "50 purple rings, 1 ball. Guess before it escapes \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
-   },
-   {
     "file": "ball_rings100_s410.mp4",
     "caption": "100 rings vs 1 ball \ud83d\udd25 Watch the combos stack. Bounce guess? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
     "sent": false
    },
    {
-    "file": "anim_lissajous100fire.mp4",
-    "caption": "100 fire curves drawn at once \ud83d\udd25 Which one is your favorite? \ud83d\udc47 #satisfying #math #lissajous #oddlysatisfying #fyp",
+    "file": "anim_lissajous36grid.mp4",
+    "caption": "36 curves, one grid \ud83c\udfaf Comment your favorite square (like C4) \ud83d\udc47 #satisfying #math #lissajous #oddlysatisfying #fyp",
     "sent": false
    },
    {
@@ -2657,18 +2677,48 @@
     "sent": false
    },
    {
-    "file": "asmr_pink_vs_indigo.mp4",
-    "caption": "PINK vs INDIGO \ud83d\ude24 A brand new rival. Pick one \ud83d\udc47 #satisfying #asmr #physics #ballrace #fyp",
-    "sent": false
-   },
-   {
     "file": "ball_rings100_s457.mp4",
     "caption": "100 cyan rings, 1 ball \ud83c\udf00 Lock in your bounce guess \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
     "sent": false
    },
    {
+    "file": "anim_lissajous36mint.mp4",
+    "caption": "Pick a square, any square \ud83c\udf3f Which one won? Comment it (like B5) \ud83d\udc47 #satisfying #math #lissajous #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "ball_rings150_s183.mp4",
+    "caption": "150 rings stacked tight \ud83d\ude2e\u200d\ud83d\udca8 Lock in your bounce guess \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "asmr_pink_vs_indigo.mp4",
+    "caption": "PINK vs INDIGO \ud83d\ude24 A brand new rival. Pick one \ud83d\udc47 #satisfying #asmr #physics #ballrace #fyp",
+    "sent": false
+   },
+   {
+    "file": "anim_lissajous100fire.mp4",
+    "caption": "100 fire curves drawn at once \ud83d\udd25 Which one is your favorite? \ud83d\udc47 #satisfying #math #lissajous #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
     "file": "ball_rings50_s407.mp4",
     "caption": "50 rings, one massive combo \ud83d\udca5 Guess the bounces \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "ball_rings50_s178.mp4",
+    "caption": "50 rings, 1 ball, watch them shatter \ud83d\udca5 Bounce guess? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "ball_rings50_s328.mp4",
+    "caption": "50 purple rings, 1 ball. Guess before it escapes \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
+    "sent": false
+   },
+   {
+    "file": "ball_rings150_s85.mp4",
+    "caption": "150 spinning rings vs 1 ball \ud83e\udd2f Watch for the mega combo. Bounce guess? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
     "sent": false
    }
   ]
