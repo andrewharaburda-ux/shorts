@@ -2,6 +2,14 @@
  "publish_time_central": "17:00",
  "queue": [
   {
+   "file": "faded_kevin.mp4",
+   "title": "Kevin Showed Up To The Field Trip Faded \ud83d\ude35\u200d\ud83d\udcab #shorts",
+   "uploaded": true,
+   "via": "pozy",
+   "video_id": "hAKDN4s11V0",
+   "publish_at": "public on upload 2026-12-23"
+  },
+  {
    "file": "ball_escape100.mp4",
    "title": "Guess How Many Bounces to Escape 100 Rings #shorts",
    "uploaded": true,
@@ -1507,6 +1515,12 @@
   "account": "17841446864975450",
   "queue": [
    {
+    "file": "faded_kevin.mp4",
+    "caption": "Kevin showed up to the field trip completely faded \ud83d\ude35\u200d\ud83d\udcab\ud83d\ude8c Would you sit next to him? #faded #animation #fieldtrip #reels",
+    "posted": false,
+    "ai_label": true
+   },
+   {
     "file": "ball_rings150_s358.mp4",
     "caption": "150 rings. 1 ball. This is the biggest one yet \ud83d\ude33 Guess the bounces \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #reels",
     "posted": true,
@@ -2092,6 +2106,13 @@
  "tiktok": {
   "note": "Posted manually by the user; the daily routine sends the file and caption.",
   "queue": [
+   {
+    "file": "faded_kevin.mp4",
+    "caption": "Kevin showed up to the field trip completely faded \ud83d\ude35\u200d\ud83d\udcab\ud83d\ude8c Would you sit next to him? #faded #animation #fieldtrip #physics #fyp",
+    "sent": true,
+    "sent_on": "2026-12-23",
+    "pozy_post_id": "6b2c5a846b547b5d9100fcf8"
+   },
    {
     "file": "ball_escape100.mp4",
     "caption": "Guess how many bounces it takes to escape 100 rings",
