@@ -2,6 +2,14 @@
  "publish_time_central": "17:00",
  "queue": [
   {
+   "file": "fried_ep2_nuggets.mp4",
+   "title": "Send This To The Friend Who's Always Fried At Lunch \ud83d\udc80 #shorts",
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b2cab8937b7da8788f8e09e",
+   "video_id": "QXlYaACrCfY"
+  },
+  {
    "file": "fried_ep1_volcano.mp4",
    "title": "Send This To The Friend Who's Always Fried In Science Class \ud83d\udc80 #shorts",
    "uploaded": true,
@@ -1540,6 +1548,12 @@
     "ai_label": true
    },
    {
+    "file": "fried_ep2_nuggets.mp4",
+    "caption": "Send this to the friend who's always fried at lunch \ud83d\udc80\ud83c\udf57 #fried #animation #school #reels",
+    "posted": false,
+    "ai_label": true
+   },
+   {
     "file": "ball_rings150_s358.mp4",
     "caption": "150 rings. 1 ball. This is the biggest one yet \ud83d\ude33 Guess the bounces \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #reels",
     "posted": true,
@@ -2125,6 +2139,14 @@
  "tiktok": {
   "note": "Posted manually by the user; the daily routine sends the file and caption.",
   "queue": [
+   {
+    "file": "fried_ep2_nuggets.mp4",
+    "caption": "Send this to the friend who's always fried at lunch \ud83d\udc80\ud83c\udf57 #fried #faded #animation #school #fyp",
+    "sent": true,
+    "sent_on": "2026-12-24",
+    "pozy_post_id": "6b2cab8f167677c0a1914ccd",
+    "note": "scheduled 11:00 CT Dec 24"
+   },
    {
     "file": "fried_ep1_volcano.mp4",
     "caption": "Send this to the friend who's always fried in science class \ud83d\udc80\ud83c\udf0b #fried #faded #animation #school #fyp",
