@@ -797,8 +797,11 @@
     "oddly satisfying",
     "shorts"
    ],
-   "uploaded": false,
-   "playlist": "PLEruTVKhdq3Q"
+   "uploaded": true,
+   "playlist": "PLEruTVKhdq3Q",
+   "via": "pozy",
+   "pozy_post_id": "6b2d33a88813fdb4c38553f3",
+   "publish_at": "pozy scheduled 2026-12-24"
   },
   {
    "file": "anim_lissajous36grid.mp4",
@@ -846,7 +849,10 @@
     "shorts"
    ],
    "playlist": "PLWjdVtDelU5E",
-   "uploaded": false
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b2d33aa12d46ec9a6189f86",
+   "publish_at": "pozy scheduled 2026-12-24"
   },
   {
    "file": "ball_rings50_s328.mp4",
@@ -902,7 +908,10 @@
     "shorts"
    ],
    "playlist": "PLEruTVKhdq3Q",
-   "uploaded": false
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b2d33ac395cd7888d896263",
+   "publish_at": "pozy scheduled 2026-12-24"
   },
   {
    "file": "asmr_pink_vs_indigo.mp4",
@@ -1542,18 +1551,6 @@
   "account": "17841446864975450",
   "queue": [
    {
-    "file": "fried_ep1_volcano.mp4",
-    "caption": "Send this to the friend who's always fried in science class \ud83d\udc80 #fried #animation #school #reels",
-    "posted": false,
-    "ai_label": true
-   },
-   {
-    "file": "fried_ep2_nuggets.mp4",
-    "caption": "Send this to the friend who's always fried at lunch \ud83d\udc80\ud83c\udf57 #fried #animation #school #reels",
-    "posted": false,
-    "ai_label": true
-   },
-   {
     "file": "ball_rings150_s358.mp4",
     "caption": "150 rings. 1 ball. This is the biggest one yet \ud83d\ude33 Guess the bounces \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #reels",
     "posted": true,
@@ -2142,10 +2139,10 @@
    {
     "file": "fried_ep2_nuggets.mp4",
     "caption": "Send this to the friend who's always fried at lunch \ud83d\udc80\ud83c\udf57 #fried #faded #animation #school #fyp",
-    "sent": true,
+    "sent": false,
     "sent_on": "2026-12-24",
     "pozy_post_id": "6b2cab8f167677c0a1914ccd",
-    "note": "scheduled 11:00 CT Dec 24"
+    "note": "TikTok post cancelled Dec 24: user moved away from the fried animations"
    },
    {
     "file": "fried_ep1_volcano.mp4",
@@ -2791,32 +2788,44 @@
    {
     "file": "asmr_pink_vs_indigo.mp4",
     "caption": "PINK vs INDIGO \ud83d\ude24 A brand new rival. Pick one \ud83d\udc47 #satisfying #asmr #physics #ballrace #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-24",
+    "pozy_post_id": "6b2d3395762ddb8ebd208e5b"
    },
    {
     "file": "anim_lissajous100fire.mp4",
     "caption": "100 fire curves drawn at once \ud83d\udd25 Which one is your favorite? \ud83d\udc47 #satisfying #math #lissajous #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-24",
+    "pozy_post_id": "6b2d3399762ddb8ebd208e6c"
    },
    {
     "file": "ball_rings50_s407.mp4",
     "caption": "50 rings, one massive combo \ud83d\udca5 Guess the bounces \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-24",
+    "pozy_post_id": "6b2d33976c508f150f75a077"
    },
    {
     "file": "ball_rings50_s178.mp4",
     "caption": "50 rings, 1 ball, watch them shatter \ud83d\udca5 Bounce guess? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-24",
+    "pozy_post_id": "6b2d339b395cd7888d89623b"
    },
    {
     "file": "ball_rings50_s328.mp4",
     "caption": "50 purple rings, 1 ball. Guess before it escapes \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-24",
+    "pozy_post_id": "6b2d339d902d73fbdb2a1337"
    },
    {
     "file": "ball_rings150_s85.mp4",
     "caption": "150 spinning rings vs 1 ball \ud83e\udd2f Watch for the mega combo. Bounce guess? \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-24",
+    "pozy_post_id": "6b2d338d395cd7888d896205"
    }
   ]
  },
