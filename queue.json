@@ -13,7 +13,10 @@
     "shorts"
    ],
    "playlist": "PLEruTVKhdq3Q",
-   "uploaded": false
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b2e80cadfd28e46360fae39",
+   "publish_at": "pozy scheduled 2026-12-25"
   },
   {
    "file": "asmr_eat_b.mp4",
@@ -27,7 +30,10 @@
     "shorts"
    ],
    "playlist": "PLEruTVKhdq3Q",
-   "uploaded": false
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b2e80ccbd997773941e201f",
+   "publish_at": "pozy scheduled 2026-12-25"
   },
   {
    "file": "asmr_nba_a.mp4",
@@ -2366,12 +2372,16 @@
    {
     "file": "asmr_eat_b.mp4",
     "caption": "Which color eats everyone? \ud83d\udfe3\ud83d\udd34\ud83d\udfe1 Pick one before it starts \ud83d\udc47 #satisfying #asmr #colors #physics #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-25",
+    "pozy_post_id": "6b2e80b1226f620a039fc268"
    },
    {
     "file": "asmr_nba_a.mp4",
     "caption": "Last NBA team standing \ud83c\udfc0 Pick your team before it starts \ud83d\udc47 #nba #basketball #satisfying #physics #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-25",
+    "pozy_post_id": "6b2e80c7dfd28e46360fae2f"
    },
    {
     "file": "asmr_countries_b.mp4",
@@ -3085,7 +3095,9 @@
    {
     "file": "asmr_pink_vs_silver.mp4",
     "caption": "PINK vs SILVER \ud83d\ude24 Too close to call. Pick one \ud83d\udc47 #satisfying #asmr #physics #ballrace #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-25",
+    "pozy_post_id": "6b2e80c58dfc2dbf7ad43675"
    },
    {
     "file": "ball_rings100_s592.mp4",
