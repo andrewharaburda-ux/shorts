@@ -75,13 +75,14 @@ def sim(seed, maxt=60):
 
 best = None
 for s in ([SEED0] if '--fixed' in sys.argv else range(SEED0, SEED0+1200)):
+    if s in (1541, 2963, 4033) and THEME != 'soccer': continue
     fr, hits, out_t, end, _ = sim(s, maxt=40)
     if end is None or (not (20 <= end <= 32) and '--fixed' not in sys.argv): continue
     ts = sorted(t for t in out_t if t is not None)
     first = ts[0]; gaps = [b-a for a, b in zip(ts, ts[1:])]
     # want: first elimination fast (hook), steady pacing, dramatic last duel
     duel = ts[-1]-ts[-2]
-    if (duel > 6 or first > 2.5) and '--fixed' not in sys.argv: continue
+    if (duel > 7 or first > 3.0) and '--fixed' not in sys.argv: continue
     score = -abs(first-1.5)*2 - max(gaps)*0.4 + min(duel, 5)*0.5
     if best is None or score > best[0]: best = (score, s)
 SEED = best[1]
@@ -150,7 +151,7 @@ def frame(t):
     else:
         e = t-END
         put(c, text_img(f"{C[WIN][0]}", FB, 120 if len(C[WIN][0])<9 else 92, GOLD), W/2, 280, 0.6+0.4*eback(clamp(e/0.4)), clamp(e/0.2))
-        put(c, text_img("WINS!", FB, 104, WHITE), W/2, 400, 0.6+0.4*eback(clamp((e-0.15)/0.4)), clamp((e-0.15)/0.2))
+        put(c, text_img("WIN!" if THEME == "nfl" else "WINS!", FB, 104, WHITE), W/2, 400, 0.6+0.4*eback(clamp((e-0.15)/0.4)), clamp((e-0.15)/0.2))
         if e > 1.2: pill(c, ENDQ, W/2, 1380, RED, WHITE, clamp((e-1.2)/0.3), 52)
         if e > 1.8: pill(c, "FOLLOW FOR THE NEXT ROUND", W/2, 1470, GOLD, NAVY, clamp((e-1.8)/0.3), 44)
     return c.convert("RGB")
