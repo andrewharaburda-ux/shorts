@@ -47,7 +47,9 @@
     "shorts"
    ],
    "playlist": "PLEruTVKhdq3Q",
-   "uploaded": false
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b2fd26fabf8fc1aa171e0c9"
   },
   {
    "file": "asmr_countries_b.mp4",
@@ -75,7 +77,9 @@
     "shorts"
    ],
    "playlist": "PLEruTVKhdq3Q",
-   "uploaded": false
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b2fd2718365b44e0d759035"
   },
   {
    "file": "ball_rings150_s543.mp4",
@@ -1701,6 +1705,19 @@
    ],
    "uploaded": false,
    "playlist": "PLEruTVKhdq3Q"
+  },
+  {
+   "file": "ball_rings50_s656.mp4",
+   "title": "Guess The Bounces To Escape 50 Rings \ud83d\udc40 #shorts",
+   "description": "50 rings\u2026 wait for the last 18 \ud83d\ude33 Comment your bounce guess!\n\n#shorts #satisfying #physics #ballescape #oddlysatisfying",
+   "tags": [
+    "satisfying",
+    "physics",
+    "ball escape",
+    "shorts"
+   ],
+   "playlist": "PLEruTVKhdq3Q",
+   "uploaded": false
   }
  ],
  "playlists": {
@@ -2356,6 +2373,12 @@
     "caption": "Radix sort: only 400 moves to fix the rainbow \ud83c\udf08\n\n#satisfying #asmr #coding #sorting #oddlysatisfying #fyp",
     "posted": false,
     "ai_label": false
+   },
+   {
+    "file": "ball_rings50_s656.mp4",
+    "caption": "50 rings\u2026 wait for the last 18 \ud83d\ude33 Guess the bounces \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #reels",
+    "posted": false,
+    "ai_label": false
    }
   ]
  },
@@ -2391,7 +2414,9 @@
    {
     "file": "asmr_eat_a.mp4",
     "caption": "Pick a color. Only one survives \ud83d\ude33\ud83d\udc47 #satisfying #asmr #colors #physics #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-26",
+    "pozy_post_id": "6b2fd26a47088268626f2235"
    },
    {
     "file": "fried_ep2_nuggets.mp4",
@@ -3108,7 +3133,9 @@
    {
     "file": "anim_lissajous36rainbow.mp4",
     "caption": "36 rainbow curves drawn at once \ud83c\udf08 Pick yours (like C4) \ud83d\udc47 #satisfying #math #lissajous #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-26",
+    "pozy_post_id": "6b2fd26c47088268626f223d"
    },
    {
     "file": "ball_rings100_s552.mp4",
@@ -3120,6 +3147,13 @@
     "file": "anim_lissajous49rainbow.mp4",
     "caption": "49 curves, one grid \ud83c\udf08 Which square wins? \ud83d\udc47 #satisfying #math #lissajous #oddlysatisfying #fyp",
     "sent": false
+   },
+   {
+    "file": "ball_rings50_s656.mp4",
+    "caption": "50 rings\u2026 wait for the last 18 \ud83d\ude33 Guess the bounces \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
+    "sent": true,
+    "sent_on": "2026-12-26",
+    "pozy_post_id": "6b2fd298ab87c5187d5349f7"
    }
   ]
  },
