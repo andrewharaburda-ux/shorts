@@ -113,8 +113,8 @@ if __name__ == "__main__":
             e = t-END
             put(c, text_img(NAMES[WIN], FB, 130, COLS[WIN]), W/2, 280, 0.6+0.4*eback(clamp(e/0.4)), clamp(e/0.2))
             put(c, text_img("ATE EVERYONE!", FB, 96, WHITE), W/2, 400, 0.6+0.4*eback(clamp((e-0.15)/0.4)), clamp((e-0.15)/0.2))
-            if e > 1.2: pill(c, "DID YOU PICK RIGHT?", W/2, 1530, RED, WHITE, clamp((e-1.2)/0.3), 52)
-            if e > 1.8: pill(c, "FOLLOW FOR THE NEXT ROUND", W/2, 1620, GOLD, NAVY, clamp((e-1.8)/0.3), 44)
+            if e > 1.2: pill(c, "DID YOU PICK RIGHT?", W/2, 1380, RED, WHITE, clamp((e-1.2)/0.3), 52)
+            if e > 1.8: pill(c, "FOLLOW FOR THE NEXT ROUND", W/2, 1470, GOLD, NAVY, clamp((e-1.8)/0.3), 44)
         return c.convert("RGB")
 
     if "--still" in sys.argv:
