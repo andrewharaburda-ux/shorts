@@ -63,7 +63,9 @@
     "shorts"
    ],
    "playlist": "PLEruTVKhdq3Q",
-   "uploaded": false
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b3123e5d77bce6fbc714ffe"
   },
   {
    "file": "asmr_eat_a.mp4",
@@ -93,7 +95,9 @@
     "shorts"
    ],
    "playlist": "PLEruTVKhdq3Q",
-   "uploaded": false
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b3123e7fbb5f8f5d7468745"
   },
   {
    "file": "asmr_pink_vs_silver.mp4",
@@ -3249,17 +3253,23 @@
    {
     "file": "asmr_goldslot_a.mp4",
     "caption": "Which country lands in GOLD? \ud83d\udfe1 Red slot = out. Pick yours \ud83d\udc47 #countries #flags #satisfying #physics #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-27",
+    "pozy_post_id": "6b3123e0aa011dc28403ca98"
    },
    {
     "file": "asmr_eat_c.mp4",
     "caption": "8 colors, 1 arena. Who eats everyone? \ud83d\ude33 Pick one \ud83d\udc47 #satisfying #asmr #colors #physics #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-27",
+    "pozy_post_id": "6b3123e22a65fe72bdd642e9"
    },
    {
     "file": "asmr_soccer_a.mp4",
     "caption": "Last club standing \u26bd Pick your club before it starts \ud83d\udc47 #soccer #football #satisfying #physics #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-27",
+    "pozy_post_id": "6b3123e4d77bce6fbc714ff1"
    },
    {
     "file": "ball_rings150_s543.mp4",
