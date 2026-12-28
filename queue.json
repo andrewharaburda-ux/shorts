@@ -111,7 +111,10 @@
     "shorts"
    ],
    "playlist": "PLEruTVKhdq3Q",
-   "uploaded": false
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b327560da55efb85c709b2c",
+   "uploaded_on": "2026-12-28"
   },
   {
    "file": "ball_rings100_s592.mp4",
@@ -125,7 +128,10 @@
     "shorts"
    ],
    "playlist": "PLEruTVKhdq3Q",
-   "uploaded": false
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b32756259e3832273844ca8",
+   "uploaded_on": "2026-12-28"
   },
   {
    "file": "anim_lissajous36rainbow.mp4",
@@ -3314,17 +3320,23 @@
    {
     "file": "asmr_pink_vs_cyan.mp4",
     "caption": "PINK vs CYAN \ud83d\ude24 Pick one before they escape \ud83d\udc47 #satisfying #asmr #physics #ballrace #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-28",
+    "pozy_post_id": "6b3275491e64dc14f1252d85"
    },
    {
     "file": "anim_lissajous36ice.mp4",
     "caption": "36 ice curves drawn at once \u2744\ufe0f Pick your square (like C4) \ud83d\udc47 #satisfying #math #lissajous #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-28",
+    "pozy_post_id": "6b32754b1e64dc14f1252da0"
    },
    {
     "file": "ball_rings50_s757.mp4",
     "caption": "50 rings\u2026 the last 24 go at ONCE \ud83d\ude33 Guess the bounces \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": false
+    "sent": true,
+    "sent_on": "2026-12-28",
+    "pozy_post_id": "6b32754eb62835836d6054f7"
    },
    {
     "file": "asmr_countries_b.mp4",
