@@ -1944,29 +1944,29 @@
   {
    "file": "door.mp4",
    "title": "You Held The Door For 6 Years \ud83d\udc80 #shorts",
-   "uploaded": true,
-   "pozy_id": "6b33fabf78047e25e6f29301",
+   "uploaded": false,
+   "pozy_id": "6b3422a67d7a043cd4e4cf7e",
    "scheduled_for": "2026-12-30T18:00:00Z",
-   "youtube_id": "XGOMIWWIfaA",
-   "published_at": "2026-12-29T21:06Z"
+   "deleted": "unpublished Dec 29 after all four went out at once",
+   "old_youtube_id": "XGOMIWWIfaA"
   },
   {
    "file": "wave.mp4",
    "title": "You Waved Back And Now Your Name Is Tyler \ud83d\udc80 #shorts",
-   "uploaded": true,
-   "pozy_id": "6b340d9911295e687ea84093",
+   "uploaded": false,
+   "pozy_id": "6b3422a711ddafdfabcdf908",
    "scheduled_for": "2026-12-31T01:00:00Z",
-   "youtube_id": "dvGN-F5o1Ek",
-   "published_at": "2026-12-29T21:06Z"
+   "deleted": "unpublished Dec 29 after all four went out at once",
+   "old_youtube_id": "dvGN-F5o1Ek"
   },
   {
    "file": "elevator.mp4",
    "title": "You Got Off On The Wrong Floor \ud83d\udc80 #shorts",
-   "uploaded": true,
-   "pozy_id": "6b3419fc4cd341f8886eb03a",
+   "uploaded": false,
+   "pozy_id": "6b3422a81ec84626d4efd11f",
    "scheduled_for": "2026-12-31T18:00:00Z",
-   "youtube_id": "-OvWOfCfCJo",
-   "published_at": "2026-12-29T21:06Z"
+   "deleted": "unpublished Dec 29 after all four went out at once",
+   "old_youtube_id": "-OvWOfCfCJo"
   }
  ],
  "playlists": {
@@ -3605,7 +3605,8 @@
     "sent": true,
     "pozy_id": "6b33fabd9ef2847931bf60b7",
     "scheduled_for": "2026-12-30T18:30:00Z",
-    "published_at": "2026-12-29T21:06Z"
+    "published_at": "2026-12-29T21:06Z",
+    "note": "posted early Dec 29 3:06pm; TikTok API cannot delete, waiting on Andrew to delete in app before reposting"
    },
    {
     "file": "wave.mp4",
@@ -3613,7 +3614,8 @@
     "sent": true,
     "pozy_id": "6b340d9b7f400230945e004f",
     "scheduled_for": "2026-12-31T01:30:00Z",
-    "published_at": "2026-12-29T21:06Z"
+    "published_at": "2026-12-29T21:06Z",
+    "note": "posted early Dec 29 3:06pm; TikTok API cannot delete, waiting on Andrew to delete in app before reposting"
    },
    {
     "file": "elevator.mp4",
@@ -3621,7 +3623,8 @@
     "sent": true,
     "pozy_id": "6b3419ffbc94aa147709b254",
     "scheduled_for": "2026-12-31T18:30:00Z",
-    "published_at": "2026-12-29T21:06Z"
+    "published_at": "2026-12-29T21:06Z",
+    "note": "posted early Dec 29 3:06pm; TikTok API cannot delete, waiting on Andrew to delete in app before reposting"
    }
   ]
  },

@@ -33,9 +33,9 @@
 - Waiter ("you too"), posted Dec 29: TikTok 7724639549422308622, YouTube 9qI9UfZkAr4
 - Minivan (wrong Uber, family vacation): posted Dec 29, YouTube jAYx4RLRWqk, TikTok 7724765799096913165
 - Phone call (fake call → business deal): posted Dec 29 3:06pm Central (all four at once)
-- Door (held the door way too long, it was automatic): posted Dec 29 3:06pm Central (all four at once)
-- Wave (waved back, now your name is Tyler): posted Dec 29 3:06pm Central (all four at once)
-- Elevator (wrong floor, it's a dentist, now you're Brian): posted Dec 29 3:06pm Central (all four at once)
+- Door (held the door way too long, it was automatic): YouTube reposting Dec 30 noon; TikTok posted Dec 29, repost once deleted
+- Wave (waved back, now your name is Tyler): YouTube reposting Dec 30 7pm; TikTok posted Dec 29, repost once deleted
+- Elevator (wrong floor, it's a dentist, now you're Brian): YouTube reposting Dec 31 noon; TikTok posted Dec 29, repost once deleted
 
 ## Pipeline
 Script > ElevenLabs voices > three.js scenes > headless Chromium frames > ffmpeg (beat, SFX, captions). Scene code lives only in the other chat's workspace.
