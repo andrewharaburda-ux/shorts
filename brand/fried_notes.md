@@ -26,6 +26,11 @@
 - Gary, Haircut: finished, NOT posted. The other chat handles them; don't post them
 
 ## Ideas not made yet
+- You hold the door for someone way too far away (making next)
+- You wave back at someone who was waving at the person behind you
+- You laugh at a joke you didn't hear and now you have to explain it
+- You get off the elevator on the wrong floor and commit to it
+- You say "no worries" to a cop and now you're his partner
 
 ## Made by this session
 - Waiter ("you too"), posted Dec 29: TikTok 7724639549422308622, YouTube 9qI9UfZkAr4
