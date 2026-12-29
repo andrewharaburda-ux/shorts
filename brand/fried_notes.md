@@ -1,0 +1,37 @@
+# Fried videos: notes from the other chat (pasted by Andrew, Dec 29)
+
+## Style
+- 3D clay-looking characters with big heads, vertical 1080x1920, about 50-68 sec
+- Opens with "You're so fucking geeked, ..."
+- One dumb decision he never admits, gets worse every 3-4 sec, ends on a callback
+- Deadpan narrator, swearing in the audio, "f*cking" in the captions
+- Captions 1-3 words at a time, new shot about every 2 sec
+- He's a college-age adult with red eyes. Never show drug use
+- Original characters and stories only
+
+## Characters
+- You: curly dark hair, teal hoodie, red half-shut eyes (in every video)
+- Wrong Class: Rafael, his mom, the teacher, lunch guy
+- Brenda: old lady, store boss, the real Brenda
+- Gary: Gary the horse, waving guy, taxi driver, auctioneer, landlord
+- Haircut: barber, bride, priest, grandma
+
+## Voices (ElevenLabs eleven_v4, stock voices only, no clones)
+- Narrator: Dan XA3P1cj7XJexe6Zq0ATX
+- You: Xander hxthX8FrjxmmGckq4gDK
+
+## Status
+- Wrong Class: new version on YouTube; old one on TikTok (Andrew deletes it in the app)
+- Brenda: posted on TikTok and YouTube
+- Gary, Haircut: finished, NOT posted. The other chat handles them; don't post them
+
+## Ideas not made yet
+- You say "you too" to the waiter and end up working his shift
+- You get in the wrong Uber and join that family's vacation
+- You fake a phone call to dodge someone and now you're in a business deal
+
+## Pipeline
+Script > ElevenLabs voices > three.js scenes > headless Chromium frames > ffmpeg (beat, SFX, captions). Scene code lives only in the other chat's workspace.
+
+## Rules for this session's daily run
+Don't post ball videos or fried videos unless Andrew says so.

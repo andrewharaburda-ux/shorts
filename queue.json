@@ -12,8 +12,12 @@
     "school",
     "shorts"
    ],
-   "uploaded": false,
-   "format": "character"
+   "uploaded": true,
+   "format": "character",
+   "via": "pozy",
+   "pozy_post_id": "6b3358a0b91d8f1f76c6b11e",
+   "youtube_id": "cF5m5s2-rcI",
+   "note": "posted by other chat"
   },
   {
    "file": "asmr_countries_a.mp4",
@@ -1881,8 +1885,10 @@
    "description": "Brenda's grocery is NOT okay \ud83d\udc80\n\n#shorts #funny #animation #comedy",
    "uploaded": true,
    "via": "pozy",
-   "pozy_post_id": "6b335b022ea3d35e89f82f73",
-   "uploaded_on": "2026-12-29"
+   "pozy_post_id": "6b33589d6a11926cd00df062",
+   "uploaded_on": "2026-12-29",
+   "youtube_id": "Q-egz1vNGpI",
+   "note": "posted by other chat"
   },
   {
    "file": "town_newyear.mp4",
@@ -3475,8 +3481,9 @@
     "caption": "Brenda's grocery is NOT okay \ud83d\udc80 #fyp #funny #animation #comedy #relatable",
     "sent": true,
     "sent_on": "2026-12-29",
-    "pozy_post_id": "6b335b00c467cf64f987e4a2",
-    "format": "character"
+    "pozy_post_id": "6b335895b91d8f1f76c6b105",
+    "format": "character",
+    "note": "posted by other chat (7724615135263722766)"
    },
    {
     "file": "town_newyear.mp4",
@@ -3488,10 +3495,9 @@
    {
     "file": "wrong-class-clean.mp4",
     "caption": "When you walk into the wrong class and just commit \ud83d\udc80 #fyp #funny #animation #school #comedy",
-    "sent": true,
-    "sent_on": "2026-12-29",
-    "pozy_post_id": "6b335b01136cd376bb970435",
-    "format": "character"
+    "sent": false,
+    "format": "character",
+    "note": "cancelled: old wrong-class.mp4 already on TikTok (7724603396719643918); other chat handles it"
    },
    {
     "file": "moon_drop.mp4",
