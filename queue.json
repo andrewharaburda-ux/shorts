@@ -128,10 +128,7 @@
     "shorts"
    ],
    "playlist": "PLEruTVKhdq3Q",
-   "uploaded": true,
-   "via": "pozy",
-   "pozy_post_id": "6b32756259e3832273844ca8",
-   "uploaded_on": "2026-12-28"
+   "uploaded": false
   },
   {
    "file": "anim_lissajous36rainbow.mp4",
@@ -1853,6 +1850,16 @@
    ],
    "playlist": "PLEruTVKhdq3Q",
    "uploaded": false
+  },
+  {
+   "file": "escape2026.mp4",
+   "title": "Can He Escape 2026? 365 Rings, 1 Ball #shorts",
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b32756259e3832273844ca8",
+   "video_id": "EJ7TUFikr3U",
+   "uploaded_on": "2026-12-28",
+   "note": "swapped into the s592 slot by another session"
   }
  ],
  "playlists": {
@@ -3354,9 +3361,7 @@
    {
     "file": "ball_rings50_s757.mp4",
     "caption": "50 rings\u2026 the last 24 go at ONCE \ud83d\ude33 Guess the bounces \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
-    "sent": true,
-    "sent_on": "2026-12-28",
-    "pozy_post_id": "6b32754eb62835836d6054f7"
+    "sent": false
    },
    {
     "file": "asmr_countries_b.mp4",
@@ -3400,6 +3405,14 @@
     "file": "ball_rings50_s785.mp4",
     "caption": "Only 18 rings left\u2026 then THIS \ud83d\ude33 Guess the bounces \ud83d\udc47 #satisfying #physics #ballescape #oddlysatisfying #fyp",
     "sent": false
+   },
+   {
+    "file": "escape2026.mp4",
+    "caption": "1 ball vs all 365 days of 2026 \ud83d\ude24 Did he get stuck on your birthday? \ud83d\udc47 #2027 #newyear #satisfying #ballescape #fyp",
+    "sent": true,
+    "sent_on": "2026-12-28",
+    "pozy_post_id": "6b32754eb62835836d6054f7",
+    "note": "swapped into the s757 slot by another session"
    }
   ]
  },
