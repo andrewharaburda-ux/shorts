@@ -1888,19 +1888,15 @@
    "file": "town_newyear.mp4",
    "title": "In This Town, Your New Year's Resolution Is PERMANENT \ud83d\ude2d #shorts",
    "description": "In this town, whatever you say at midnight, you have to do. Forever. What are you saying? \ud83d\udc47\n\n#inthistown #newyear #2027 #animation #shorts",
-   "uploaded": true,
-   "via": "pozy",
-   "pozy_post_id": "6b32fd5d3b87e93111af03e4",
-   "uploaded_on": "2026-12-29"
+   "uploaded": false,
+   "note": "cancelled: user wants only fried character videos (Dec 29); Pozy posts set back to draft"
   },
   {
    "file": "moon_drop.mp4",
    "title": "What If The New Year's Ball Drop Was The Actual Moon? #shorts",
    "description": "What if the New Year's Eve ball drop was the ACTUAL Moon? \ud83c\udf15\ud83d\udca5 What should I simulate next? \ud83d\udc47\n\n#whatif #simulation #newyear #space #shorts",
-   "uploaded": true,
-   "via": "pozy",
-   "pozy_post_id": "6b32f831ac6cb4b4ca22c20e",
-   "uploaded_on": "2026-12-30"
+   "uploaded": false,
+   "note": "cancelled: user wants only fried character videos (Dec 29); Pozy posts set back to draft"
   }
  ],
  "playlists": {
@@ -1926,7 +1922,8 @@
     "file": "town_newyear.mp4",
     "caption": "In this town, your New Year's resolution is PERMANENT \ud83d\ude2d What are you saying at midnight? \ud83d\udc47 #newyear #animation #reels",
     "posted": false,
-    "ai_label": true
+    "ai_label": true,
+    "note": "cancelled: user wants only fried character videos (Dec 29); Pozy posts set back to draft"
    },
    {
     "file": "asmr_countries_a.mp4",
@@ -3484,10 +3481,9 @@
    {
     "file": "town_newyear.mp4",
     "caption": "In this town, your New Year's resolution is PERMANENT \ud83d\ude2d What are you saying at midnight? \ud83d\udc47 #inthistown #newyear #2027 #animation #fyp",
-    "sent": true,
-    "sent_on": "2026-12-29",
-    "pozy_post_id": "6b32fd5a3b87e93111af03d5",
-    "format": "character"
+    "sent": false,
+    "format": "character",
+    "note": "cancelled: user wants only fried character videos (Dec 29); Pozy posts set back to draft"
    },
    {
     "file": "wrong-class-clean.mp4",
@@ -3500,10 +3496,9 @@
    {
     "file": "moon_drop.mp4",
     "caption": "What if the New Year's Eve ball drop was the ACTUAL Moon? \ud83c\udf15\ud83d\udca5 What should I simulate next? \ud83d\udc47 #whatif #simulation #newyear #space #fyp",
-    "sent": true,
-    "sent_on": "2026-12-30",
-    "pozy_post_id": "6b32f82e2309698bf9e451b6",
-    "format": "whatif"
+    "sent": false,
+    "format": "whatif",
+    "note": "cancelled: user wants only fried character videos (Dec 29); Pozy posts set back to draft"
    }
   ]
  },
