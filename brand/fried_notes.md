@@ -32,10 +32,10 @@
 ## Made by this session
 - Waiter ("you too"), posted Dec 29: TikTok 7724639549422308622, YouTube 9qI9UfZkAr4
 - Minivan (wrong Uber, family vacation): posted Dec 29, YouTube jAYx4RLRWqk, TikTok 7724765799096913165
-- Phone call (fake call → business deal): scheduled Dec 29 6pm (YouTube) and 6:30pm (TikTok) Central
-- Door (held the door way too long, it was automatic): scheduled Dec 30 noon (YouTube) and 12:30pm (TikTok) Central
-- Wave (waved back, now your name is Tyler): scheduled Dec 30 7pm (YouTube) and 7:30pm (TikTok) Central
-- Elevator (wrong floor, it's a dentist, now you're Brian): scheduled Dec 31 noon (YouTube) and 12:30pm (TikTok) Central
+- Phone call (fake call → business deal): posted Dec 29 3:06pm Central (all four at once)
+- Door (held the door way too long, it was automatic): posted Dec 29 3:06pm Central (all four at once)
+- Wave (waved back, now your name is Tyler): posted Dec 29 3:06pm Central (all four at once)
+- Elevator (wrong floor, it's a dentist, now you're Brian): posted Dec 29 3:06pm Central (all four at once)
 
 ## Pipeline
 Script > ElevenLabs voices > three.js scenes > headless Chromium frames > ffmpeg (beat, SFX, captions). Scene code lives only in the other chat's workspace.

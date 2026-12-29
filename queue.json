@@ -1932,33 +1932,41 @@
    "file": "phonecall.mp4",
    "title": "You Faked A Phone Call And Became The CEO \ud83d\udc80 #shorts",
    "description": "You faked a phone call to dodge your neighbor and now you run a company \ud83d\udc80\n\n#shorts #funny #animation #comedy",
-   "uploaded": false,
+   "uploaded": true,
    "scheduled_for": "2026-12-30T00:00:00Z",
    "format": "character",
    "via": "pozy",
    "pozy_post_id": "6b33f53b7effc7bae0175c1e",
-   "note": "fried episode, user said do whatever's best Dec 29"
+   "note": "fried episode, user said do whatever's best Dec 29",
+   "youtube_id": "qYEvd6vHUy8",
+   "published_at": "2026-12-29T21:06Z"
   },
   {
    "file": "door.mp4",
    "title": "You Held The Door For 6 Years \ud83d\udc80 #shorts",
-   "uploaded": false,
+   "uploaded": true,
    "pozy_id": "6b33fabf78047e25e6f29301",
-   "scheduled_for": "2026-12-30T18:00:00Z"
+   "scheduled_for": "2026-12-30T18:00:00Z",
+   "youtube_id": "XGOMIWWIfaA",
+   "published_at": "2026-12-29T21:06Z"
   },
   {
    "file": "wave.mp4",
    "title": "You Waved Back And Now Your Name Is Tyler \ud83d\udc80 #shorts",
-   "uploaded": false,
+   "uploaded": true,
    "pozy_id": "6b340d9911295e687ea84093",
-   "scheduled_for": "2026-12-31T01:00:00Z"
+   "scheduled_for": "2026-12-31T01:00:00Z",
+   "youtube_id": "dvGN-F5o1Ek",
+   "published_at": "2026-12-29T21:06Z"
   },
   {
    "file": "elevator.mp4",
    "title": "You Got Off On The Wrong Floor \ud83d\udc80 #shorts",
-   "uploaded": false,
+   "uploaded": true,
    "pozy_id": "6b3419fc4cd341f8886eb03a",
-   "scheduled_for": "2026-12-31T18:00:00Z"
+   "scheduled_for": "2026-12-31T18:00:00Z",
+   "youtube_id": "-OvWOfCfCJo",
+   "published_at": "2026-12-29T21:06Z"
   }
  ],
  "playlists": {
@@ -3584,32 +3592,36 @@
    {
     "file": "phonecall.mp4",
     "caption": "you faked a phone call and now you're the CEO \ud83d\udc80 #fyp #funny #animation #comedy #relatable",
-    "sent": false,
+    "sent": true,
     "scheduled_for": "2026-12-30T00:30:00Z",
     "pozy_post_id": "6b33f537a7196f618ffca441",
     "format": "character",
-    "note": "fried episode, user said do whatever's best Dec 29"
+    "note": "fried episode, user said do whatever's best Dec 29",
+    "published_at": "2026-12-29T21:06Z"
    },
    {
     "file": "door.mp4",
     "caption": "you held the door for 6 years \ud83d\udc80 #fyp #funny #animation #comedy #relatable",
-    "sent": false,
+    "sent": true,
     "pozy_id": "6b33fabd9ef2847931bf60b7",
-    "scheduled_for": "2026-12-30T18:30:00Z"
+    "scheduled_for": "2026-12-30T18:30:00Z",
+    "published_at": "2026-12-29T21:06Z"
    },
    {
     "file": "wave.mp4",
     "caption": "you waved back at someone waving at the guy behind you \ud83d\udc80 #fyp #funny #animation #comedy #relatable",
-    "sent": false,
+    "sent": true,
     "pozy_id": "6b340d9b7f400230945e004f",
-    "scheduled_for": "2026-12-31T01:30:00Z"
+    "scheduled_for": "2026-12-31T01:30:00Z",
+    "published_at": "2026-12-29T21:06Z"
    },
    {
     "file": "elevator.mp4",
     "caption": "you got off the elevator on the wrong floor \ud83d\udc80 #fyp #funny #animation #comedy #relatable",
-    "sent": false,
+    "sent": true,
     "pozy_id": "6b3419ffbc94aa147709b254",
-    "scheduled_for": "2026-12-31T18:30:00Z"
+    "scheduled_for": "2026-12-31T18:30:00Z",
+    "published_at": "2026-12-29T21:06Z"
    }
   ]
  },
