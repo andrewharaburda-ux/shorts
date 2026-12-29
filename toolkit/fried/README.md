@@ -8,6 +8,8 @@ Everything needed to make the "You're so fucking geeked..." 3D clay videos: char
 
 Needs Node, Python 3 and ffmpeg.
 
+If setup can't download Playwright's Chromium (blocked network), point the renderer at an installed one: `export FRIED_CHROME=/opt/pw-browsers/chromium` (any Chrome/Chromium path works). Unset, it uses Playwright's own browser.
+
 ## What's here
 
 | Path | What it is |

@@ -6,7 +6,7 @@ class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(s,*a): pass
 threading.Thread(target=http.server.ThreadingHTTPServer(('127.0.0.1',port),Q).serve_forever,daemon=True).start()
 with sync_playwright() as p:
-    b=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
+    b=p.chromium.launch(executable_path=os.environ.get('FRIED_CHROME') or None,args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
     g=b.new_page(viewport=dict(width=1080,height=1920)); g.on('console',lambda m:print('JS',m.text) if m.type=='error' else None); g.on('pageerror',lambda e:print('ERR',e))
     g.goto(f'http://127.0.0.1:{port}/index.html'); g.wait_for_function('window.ready',timeout=60000)
     fr=lambda t:base64.b64decode(g.evaluate(f'(renderAt({t}),grab())').split(',')[1])
