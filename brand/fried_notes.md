@@ -36,6 +36,7 @@
 - Minivan (wrong Uber, family vacation): posted Dec 29, YouTube jAYx4RLRWqk, TikTok 7724765799096913165
 - Phone call (fake call → business deal): scheduled Dec 29 6pm (YouTube) and 6:30pm (TikTok) Central
 - Door (held the door way too long, it was automatic): scheduled Dec 30 noon (YouTube) and 12:30pm (TikTok) Central
+- Wave (waved back, now your name is Tyler): scheduled Dec 30 7pm (YouTube) and 7:30pm (TikTok) Central
 
 ## Pipeline
 Script > ElevenLabs voices > three.js scenes > headless Chromium frames > ffmpeg (beat, SFX, captions). Scene code lives only in the other chat's workspace.
