@@ -1,0 +1,13 @@
+node_modules
+whisper
+__pycache__
+episodes/*/takes
+episodes/*/index.html
+episodes/*/*.ttf
+episodes/*/main.js
+episodes/*/l.txt
+*.wav
+*.mp4
+*.jpg
+!characters.jpg
+package*.json

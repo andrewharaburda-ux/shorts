@@ -1,0 +1,33 @@
+import sys;sys.path.insert(0,'../../lib')
+from cutlib import *
+L=[('a1','n',"You're so fucking geeked, a guy waved at you, so you waved back.",.12,'wave1'),
+('a2','n',"He wasn't waving at you.",.4,'notyou'),
+('a3','n',"And you can't just put your arm down.",.08,'arm'),
+('a3b','n',"He'll know.",.3,'know'),
+('a4','n',"So you act like you're getting a taxi.",.15,'act'),
+('a5','n',"A fucking taxi stops.",.2,'taxi'),
+('t1','t',"Where to, boss?",.35,'driver'),
+('y1','y',"Uh. Straight.",.4,'straight'),
+('a6','n',"It's been forty minutes.",.35,'forty'),
+('a7','n',"He drops you off at some rich people shit.",.12,'rich'),
+('a8','n',"Your arm is still up.",.15,'still'),
+('u1','u',"Sold! To the man in the hoodie!",.3,'sold'),
+('a9','n',"You just bought a fucking horse.",.5,'horse'),
+('b1','n',"You live on the third floor.",.5,'lift'),
+('b2','n',"The horse's name is Gary.",.35,'gary'),
+('b3','n',"Your landlord knocks on the door.",.15,'knock'),
+('g1','g',"Is that a fucking horse?",.45,'land1'),
+('y2','y',"That's my roommate.",.55,'room'),
+('g2','g',"Is he on the lease?",.45,'land2'),
+('b4','n',"Now Gary's on the fucking lease.",.25,'lease'),
+('b5','n',"Gary pays half the rent.",.2,'rent'),
+('b6','n',"You don't ask how.",.45,'how'),
+('c1','n',"Then you take Gary for a walk, and you see that same guy.",.1,'walk'),
+('c2','n',"He's waving again.",.25,'again'),
+('c3','n',"You're not falling for that shit twice.",.25,'twice'),
+('w1','w',"Bro! That's my fucking horse!",.45,'mine'),
+('w2','w',"Gary?",.45,'garyq'),
+('c4','n',"Gary waves back.",.7,'gwave'),
+('y3','y',"He wasn't waving at you, bro.",1.0,'end')]
+if __name__=='__main__':
+    build(L,{'n':takes('dan'),'y':takes('xander'),'t':takes('cobalt'),'u':takes('dusty'),'g':takes('goddess'),'w':takes('jerry')},{'n':1.07,'y':1.06,'t':1.0,'u':1.03,'g':1.03,'w':1.03})

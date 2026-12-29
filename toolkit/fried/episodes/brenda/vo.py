@@ -1,0 +1,30 @@
+import sys;sys.path.insert(0,'../../lib')
+from cutlib import *
+L=[('a1', 'n', "You're so fucking geeked, a lady at the store asked you where the milk is,", 0.04, 'store1'),
+('a2', 'n', "and you felt bad saying you don't work there.", 0.22, 'felt'),
+('a3', 'n', 'So you walked her to the milk.', 0.3, 'walk'),
+('l1', 'l', 'Thank you, sweetie. Are you new?', 0.4, 'lady1'),
+('y1', 'y', 'Yeah.', 0.55, 'yeah'),
+('a5', 'n', 'Now you work there.', 0.45, 'work'),
+('a6', 'n', 'Some guy hands you a vest.', 0.1, 'vest'),
+('a7', 'n', 'The vest says Brenda.', 0.35, 'tag'),
+('m1', 'm', 'Brenda! Register four!', 0.3, 'boss1'),
+('b2', 'n', "You don't know how to use a fucking register.", 0.25, 'reg'),
+('b3', 'n', 'So you just been letting people leave.', 0.3, 'leave'),
+('b4', 'n', 'The line is out the fucking door.', 0.4, 'line'),
+('b5', 'n', 'Employee of the month.', 0.5, 'eom'),
+('c1', 'n', "It's been two weeks.", 0.12, 'weeks'),
+('c2', 'n', 'You still never got your chips.', 0.35, 'chips'),
+('c3', 'n', 'Then the boss calls you in his office.', 0.25, 'office'),
+('m2', 'm', "Brenda. I'm retiring. It's all yours.", 0.5, 'boss2'),
+('c5', 'n', 'You own a fucking grocery store.', 0.6, 'own'),
+('d1', 'n', 'Then the real Brenda gets back from vacation.', 0.3, 'bren1'),
+('k1', 'k', 'Why the fuck are you wearing my vest?', 0.6, 'bren2'),
+('y2', 'y', "You're two weeks late, Brenda.", 0.6, 'you2'),
+('k2', 'k', "Oh my god. I'm so sorry.", 0.3, 'bren3'),
+('d4', 'n', 'She fucking apologizes.', 0.45, 'apol'),
+('e1', 'n', 'Then that same lady comes back.', 0.3, 'back'),
+('l2', 'l', "Sweetie, where's the milk?", 0.55, 'lady2'),
+('y3', 'y', "Ma'am, I don't fucking work here.", 1.0, 'end')]
+if __name__=='__main__':
+    build(L,{'n':takes('dan'),'y':takes('xander'),'l':takes('linda'),'m':takes('cobalt'),'k':takes('dusty')},{'n':1.07,'y':1.06,'l':1.02,'m':1.0,'k':1.03})
