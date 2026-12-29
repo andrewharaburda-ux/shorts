@@ -11,3 +11,5 @@ episodes/*/l.txt
 *.jpg
 !characters.jpg
 package*.json
+episodes/*/status*.json
+episodes/*/render.log
