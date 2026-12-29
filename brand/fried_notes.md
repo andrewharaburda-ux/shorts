@@ -26,9 +26,11 @@
 - Gary, Haircut: finished, NOT posted. The other chat handles them; don't post them
 
 ## Ideas not made yet
-- You say "you too" to the waiter and end up working his shift
-- You get in the wrong Uber and join that family's vacation
 - You fake a phone call to dodge someone and now you're in a business deal
+
+## Made by this session
+- Waiter ("you too"), posted Dec 29: TikTok 7724639549422308622, YouTube 9qI9UfZkAr4
+- Minivan (wrong Uber, family vacation): rendered Dec 29, waiting on Andrew
 
 ## Pipeline
 Script > ElevenLabs voices > three.js scenes > headless Chromium frames > ffmpeg (beat, SFX, captions). Scene code lives only in the other chat's workspace.
