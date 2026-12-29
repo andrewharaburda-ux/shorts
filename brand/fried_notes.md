@@ -26,11 +26,11 @@
 - Gary, Haircut: finished, NOT posted. The other chat handles them; don't post them
 
 ## Ideas not made yet
-- You fake a phone call to dodge someone and now you're in a business deal
 
 ## Made by this session
 - Waiter ("you too"), posted Dec 29: TikTok 7724639549422308622, YouTube 9qI9UfZkAr4
 - Minivan (wrong Uber, family vacation): posted Dec 29, YouTube jAYx4RLRWqk, TikTok 7724765799096913165
+- Phone call (fake call → business deal): rendered Dec 29, waiting on Andrew
 
 ## Pipeline
 Script > ElevenLabs voices > three.js scenes > headless Chromium frames > ffmpeg (beat, SFX, captions). Scene code lives only in the other chat's workspace.
