@@ -35,3 +35,6 @@ Script > ElevenLabs voices > three.js scenes > headless Chromium frames > ffmpeg
 
 ## Rules for this session's daily run
 Don't post ball videos or fried videos unless Andrew says so.
+
+## YouTube cleanup (Dec 29)
+All 59 old physics Shorts/videos on the YouTube channel were set to PRIVATE (not deleted) via Pozy updatePostMetadata, so the channel shows only fried videos. To restore one, set privacyStatus back to "public". Left public: Brenda (Q-egz1vNGpI), Wrong Class (cF5m5s2-rcI), the two old "fried" episodes (qE_ppmLWT34, QXlYaACrCfY), the bubbles history video (BR7Fadnqt1c). The user's 5 personal unlisted videos were not touched.
