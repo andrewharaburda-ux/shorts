@@ -2,6 +2,20 @@
  "publish_time_central": "17:00",
  "queue": [
   {
+   "file": "wrong-class-clean.mp4",
+   "title": "When You Walk Into The Wrong Class \ud83d\udc80 #shorts",
+   "description": "When you walk into the wrong class and just commit \ud83d\udc80\n\n#shorts #funny #animation #school #comedy",
+   "tags": [
+    "funny",
+    "animation",
+    "comedy",
+    "school",
+    "shorts"
+   ],
+   "uploaded": false,
+   "format": "character"
+  },
+  {
    "file": "asmr_countries_a.mp4",
    "title": "12 Countries, 1 Spinning Ring... Last One Standing Wins \ud83c\udf0d #shorts",
    "description": "Last Country Standing \ud83c\udf0d Pick yours before it starts \ud83d\udc47\n\n#countries #flags #satisfying #physics #shorts",
@@ -1860,6 +1874,33 @@
    "video_id": "EJ7TUFikr3U",
    "uploaded_on": "2026-12-28",
    "note": "swapped into the s592 slot by another session"
+  },
+  {
+   "file": "brenda.mp4",
+   "title": "Brenda's Grocery Is NOT Okay \ud83d\udc80 #shorts",
+   "description": "Brenda's grocery is NOT okay \ud83d\udc80\n\n#shorts #funny #animation #comedy",
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b335b022ea3d35e89f82f73",
+   "uploaded_on": "2026-12-29"
+  },
+  {
+   "file": "town_newyear.mp4",
+   "title": "In This Town, Your New Year's Resolution Is PERMANENT \ud83d\ude2d #shorts",
+   "description": "In this town, whatever you say at midnight, you have to do. Forever. What are you saying? \ud83d\udc47\n\n#inthistown #newyear #2027 #animation #shorts",
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b32fd5d3b87e93111af03e4",
+   "uploaded_on": "2026-12-29"
+  },
+  {
+   "file": "moon_drop.mp4",
+   "title": "What If The New Year's Ball Drop Was The Actual Moon? #shorts",
+   "description": "What if the New Year's Eve ball drop was the ACTUAL Moon? \ud83c\udf15\ud83d\udca5 What should I simulate next? \ud83d\udc47\n\n#whatif #simulation #newyear #space #shorts",
+   "uploaded": true,
+   "via": "pozy",
+   "pozy_post_id": "6b32f831ac6cb4b4ca22c20e",
+   "uploaded_on": "2026-12-30"
   }
  ],
  "playlists": {
@@ -1869,6 +1910,24 @@
  "instagram": {
   "account": "17841446864975450",
   "queue": [
+   {
+    "file": "brenda.mp4",
+    "caption": "Brenda's grocery is NOT okay \ud83d\udc80 #funny #animation #comedy #reels",
+    "posted": false,
+    "ai_label": true
+   },
+   {
+    "file": "wrong-class-clean.mp4",
+    "caption": "When you walk into the wrong class and just commit \ud83d\udc80 #funny #animation #school #reels",
+    "posted": false,
+    "ai_label": true
+   },
+   {
+    "file": "town_newyear.mp4",
+    "caption": "In this town, your New Year's resolution is PERMANENT \ud83d\ude2d What are you saying at midnight? \ud83d\udc47 #newyear #animation #reels",
+    "posted": false,
+    "ai_label": true
+   },
    {
     "file": "asmr_countries_a.mp4",
     "caption": "Last Country Standing \ud83c\udf0d Pick yours before it starts \ud83d\udc47 #countries #flags #satisfying #physics #reels",
@@ -3413,6 +3472,38 @@
     "sent_on": "2026-12-28",
     "pozy_post_id": "6b32754eb62835836d6054f7",
     "note": "swapped into the s757 slot by another session"
+   },
+   {
+    "file": "brenda.mp4",
+    "caption": "Brenda's grocery is NOT okay \ud83d\udc80 #fyp #funny #animation #comedy #relatable",
+    "sent": true,
+    "sent_on": "2026-12-29",
+    "pozy_post_id": "6b335b00c467cf64f987e4a2",
+    "format": "character"
+   },
+   {
+    "file": "town_newyear.mp4",
+    "caption": "In this town, your New Year's resolution is PERMANENT \ud83d\ude2d What are you saying at midnight? \ud83d\udc47 #inthistown #newyear #2027 #animation #fyp",
+    "sent": true,
+    "sent_on": "2026-12-29",
+    "pozy_post_id": "6b32fd5a3b87e93111af03d5",
+    "format": "character"
+   },
+   {
+    "file": "wrong-class-clean.mp4",
+    "caption": "When you walk into the wrong class and just commit \ud83d\udc80 #fyp #funny #animation #school #comedy",
+    "sent": true,
+    "sent_on": "2026-12-29",
+    "pozy_post_id": "6b335b01136cd376bb970435",
+    "format": "character"
+   },
+   {
+    "file": "moon_drop.mp4",
+    "caption": "What if the New Year's Eve ball drop was the ACTUAL Moon? \ud83c\udf15\ud83d\udca5 What should I simulate next? \ud83d\udc47 #whatif #simulation #newyear #space #fyp",
+    "sent": true,
+    "sent_on": "2026-12-30",
+    "pozy_post_id": "6b32f82e2309698bf9e451b6",
+    "format": "whatif"
    }
   ]
  },
