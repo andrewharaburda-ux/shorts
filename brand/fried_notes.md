@@ -27,7 +27,6 @@
 
 ## Ideas not made yet
 - You laugh at a joke you didn't hear and now you have to explain it
-- You get off the elevator on the wrong floor and commit to it
 - You say "no worries" to a cop and now you're his partner
 
 ## Made by this session
@@ -36,6 +35,7 @@
 - Phone call (fake call → business deal): scheduled Dec 29 6pm (YouTube) and 6:30pm (TikTok) Central
 - Door (held the door way too long, it was automatic): scheduled Dec 30 noon (YouTube) and 12:30pm (TikTok) Central
 - Wave (waved back, now your name is Tyler): scheduled Dec 30 7pm (YouTube) and 7:30pm (TikTok) Central
+- Elevator (wrong floor, it's a dentist, now you're Brian): scheduled Dec 31 noon (YouTube) and 12:30pm (TikTok) Central
 
 ## Pipeline
 Script > ElevenLabs voices > three.js scenes > headless Chromium frames > ffmpeg (beat, SFX, captions). Scene code lives only in the other chat's workspace.
