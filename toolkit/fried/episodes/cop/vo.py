@@ -1,0 +1,31 @@
+import sys;sys.path.insert(0,'../../lib')
+from cutlib import *
+L=[('a1','n',"You're so fucking geeked, a cop bumped into you at the gas station.",0.71,'bump'),
+('c1','c',"Oh, my bad.",0.66,'mybad'),
+('y1','y',"No worries, partner.",0.81,'partner'),
+('a2','n',"You have never said partner in your life.",0.71,'never'),
+('c2','c',"Partner?",1.2,'partnerq'),
+('a3','n',"He stares at you for a long time.",1.6,'stare'),
+('c3','c',"Get in the car.",0.71,'getin'),
+('a4','n',"You get in the car.",0.66,'car'),
+('a5','n',"The front seat.",0.71,'front'),
+('c4','c',"My last partner retired yesterday.",0.66,'retired'),
+('y2','y',"Rough.",0.71,'rough'),
+('a6','n',"He hands you a badge.",0.66,'badge'),
+('a7','n',"It says Officer Dave.",0.71,'dave'),
+('a8','n',"You are not Dave.",0.66,'notdave'),
+('a9','n',"You keep it anyway.",0.71,'keep'),
+('c5','c',"Suspect heading north! Which way?",0.66,'north'),
+('b1','n',"You do not know which way north is.",0.66,'dontknow'),
+('b2','n',"You point left.",1.1,'point'),
+('b3','n',"It's correct.",0.71,'correct'),
+('c6','c',"Holy shit. You're a natural.",0.71,'natural'),
+('b4','n',"You catch the guy.",0.66,'catch'),
+('b5','n',"He stole a shopping cart.",0.71,'cart'),
+('b6','n',"You get a fucking medal.",0.66,'medal'),
+('k1','k',"Thank you, Officer Dave.",0.71,'mayor'),
+('y3','y',"No worries, partner.",0.81,'again'),
+('b7','n',"The cop starts crying.",1.5,'cry'),
+('b8','n',"You work Tuesdays now.",1.0,'end')]
+if __name__=='__main__':
+    build(L,{'n':takes('dan'),'y':takes('xander'),'c':takes('lukas'),'k':takes('jerry')},{'n':1.0,'y':1.06,'c':1.0,'k':1.0})
