@@ -1976,9 +1976,10 @@
    "title": "You said \"no worries partner\" to a cop. Now you're Officer Dave \ud83d\udc80",
    "pozy_id": "6b36a059c9629e01d14d1bac",
    "scheduled_for": "2026-12-31T23:00Z",
-   "uploaded": false,
+   "uploaded": true,
    "format": "character",
-   "note": "fried episode"
+   "note": "fried episode",
+   "youtube_id": "EhwiF2Jjw7M"
   }
  ],
  "playlists": {
