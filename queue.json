@@ -1964,11 +1964,12 @@
   {
    "file": "elevator.mp4",
    "title": "You Got Off On The Wrong Floor \ud83d\udc80 #shorts",
-   "uploaded": false,
+   "uploaded": true,
    "pozy_id": "6b3422a81ec84626d4efd11f",
    "scheduled_for": "2026-12-31T18:00:00Z",
    "deleted": "unpublished Dec 29 after all four went out at once",
-   "old_youtube_id": "-OvWOfCfCJo"
+   "old_youtube_id": "-OvWOfCfCJo",
+   "youtube_id": "uS-Ym7eKOdI"
   }
  ],
  "playlists": {
@@ -3635,7 +3636,9 @@
     "pozy_post_id": "6b36931ed71eea394687b5bc",
     "scheduled_for": "2026-12-31T17:38Z",
     "format": "character",
-    "note": "repost after original was deleted, per user \"Delete and repost\""
+    "note": "repost after original was deleted, per user \"Delete and repost\"",
+    "tiktok_id": "7725523919725202701",
+    "published_at": "2026-12-31T17:38Z"
    },
    {
     "file": "wave.mp4",
