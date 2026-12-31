@@ -26,7 +26,7 @@
 - Gary, Haircut: finished, NOT posted. The other chat handles them; don't post them
 
 ## Ideas not made yet
-- You laugh at a joke you didn't hear and now you have to explain it
+- You laugh at a joke you didn't hear and now you have to explain it (MADE: joke.mp4, Dec 31)
 - You say "no worries" to a cop and now you're his partner (MADE: cop.mp4, Dec 31)
 
 ## Made by this session

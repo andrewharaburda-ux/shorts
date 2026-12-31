@@ -1980,6 +1980,15 @@
    "format": "character",
    "note": "fried episode",
    "youtube_id": "EhwiF2Jjw7M"
+  },
+  {
+   "file": "joke.mp4",
+   "title": "You laughed at a joke you didn't hear. Now you have a comedy special \ud83d\udc80",
+   "pozy_id": "6b36e5b8188d648e6180dbbb",
+   "scheduled_for": "2027-01-02T00:00Z",
+   "uploaded": false,
+   "format": "character",
+   "note": "fried episode"
   }
  ],
  "playlists": {
@@ -3685,6 +3694,15 @@
     "sent": true,
     "pozy_post_id": "6b36a05b4b64e43a9c738a6d",
     "scheduled_for": "2027-01-01T22:00Z",
+    "format": "character",
+    "note": "fried episode"
+   },
+   {
+    "file": "joke.mp4",
+    "caption": "you laughed at a joke you didn't hear \ud83d\udc80 #fyp #funny #animation #comedy #relatable",
+    "sent": true,
+    "pozy_post_id": "6b36e5babd086d78811f1e41",
+    "scheduled_for": "2027-01-02T18:30Z",
     "format": "character",
     "note": "fried episode"
    }
