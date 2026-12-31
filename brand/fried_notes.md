@@ -27,7 +27,7 @@
 
 ## Ideas not made yet
 - You laugh at a joke you didn't hear and now you have to explain it
-- You say "no worries" to a cop and now you're his partner
+- You say "no worries" to a cop and now you're his partner (MADE: cop.mp4, Dec 31)
 
 ## Made by this session
 - Waiter ("you too"), posted Dec 29: TikTok 7724639549422308622, YouTube 9qI9UfZkAr4
