@@ -3598,7 +3598,7 @@
     "scheduled_for": "2026-12-30T00:30:00Z",
     "pozy_post_id": "6b33f537a7196f618ffca441",
     "format": "character",
-    "note": "fried episode, user said do whatever's best Dec 29",
+    "note": "fried episode, user said do whatever's best Dec 29; original removed from TikTok 2026-12-29T21:23Z",
     "published_at": "2026-12-29T21:06Z"
    },
    {
@@ -3608,7 +3608,7 @@
     "pozy_id": "6b33fabd9ef2847931bf60b7",
     "scheduled_for": "2026-12-30T18:30:00Z",
     "published_at": "2026-12-29T21:06Z",
-    "note": "posted early Dec 29 3:06pm; TikTok API cannot delete, waiting on Andrew to delete in app before reposting"
+    "note": "posted early Dec 29 3:06pm; TikTok API cannot delete, waiting on Andrew to delete in app before reposting; original removed from TikTok 2026-12-29T21:23Z"
    },
    {
     "file": "wave.mp4",
@@ -3617,7 +3617,7 @@
     "pozy_id": "6b340d9b7f400230945e004f",
     "scheduled_for": "2026-12-31T01:30:00Z",
     "published_at": "2026-12-29T21:06Z",
-    "note": "posted early Dec 29 3:06pm; TikTok API cannot delete, waiting on Andrew to delete in app before reposting"
+    "note": "posted early Dec 29 3:06pm; TikTok API cannot delete, waiting on Andrew to delete in app before reposting; original removed from TikTok 2026-12-29T21:23Z"
    },
    {
     "file": "elevator.mp4",
@@ -3626,7 +3626,43 @@
     "pozy_id": "6b3419ffbc94aa147709b254",
     "scheduled_for": "2026-12-31T18:30:00Z",
     "published_at": "2026-12-29T21:06Z",
-    "note": "posted early Dec 29 3:06pm; TikTok API cannot delete, waiting on Andrew to delete in app before reposting"
+    "note": "posted early Dec 29 3:06pm; TikTok API cannot delete, waiting on Andrew to delete in app before reposting; original removed from TikTok 2026-12-29T21:23Z"
+   },
+   {
+    "file": "door.mp4",
+    "caption": "you held the door for 6 years \ud83d\udc80 #fyp #funny #animation #comedy #relatable",
+    "sent": true,
+    "pozy_post_id": "6b36931ed71eea394687b5bc",
+    "scheduled_for": "2026-12-31T17:38Z",
+    "format": "character",
+    "note": "repost after original was deleted, per user \"Delete and repost\""
+   },
+   {
+    "file": "wave.mp4",
+    "caption": "you waved back at someone waving at the guy behind you \ud83d\udc80 #fyp #funny #animation #comedy #relatable",
+    "sent": true,
+    "pozy_post_id": "6b36932a7032ad416c495161",
+    "scheduled_for": "2026-12-31T21:00Z",
+    "format": "character",
+    "note": "repost after original was deleted, per user \"Delete and repost\""
+   },
+   {
+    "file": "elevator.mp4",
+    "caption": "you got off the elevator on the wrong floor \ud83d\udc80 #fyp #funny #animation #comedy #relatable",
+    "sent": true,
+    "pozy_post_id": "6b36932c5208e0e2813dd8d2",
+    "scheduled_for": "2027-01-01T01:00Z",
+    "format": "character",
+    "note": "repost after original was deleted, per user \"Delete and repost\""
+   },
+   {
+    "file": "phonecall.mp4",
+    "caption": "you faked a phone call and now you're the CEO \ud83d\udc80 #fyp #funny #animation #comedy #relatable",
+    "sent": true,
+    "pozy_post_id": "6b36932e5208e0e2813dd8dd",
+    "scheduled_for": "2027-01-01T17:00Z",
+    "format": "character",
+    "note": "repost after original was deleted, per user \"Delete and repost\""
    }
   ]
  },
