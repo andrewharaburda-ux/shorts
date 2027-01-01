@@ -3699,7 +3699,8 @@
     "pozy_post_id": "6b36a05b4b64e43a9c738a6d",
     "scheduled_for": "2027-01-01T22:00Z",
     "format": "character",
-    "note": "fried episode"
+    "note": "fried episode; sent to TikTok drafts for Voyage Voyage sound",
+    "draft_sent_at": "2027-01-01T22:02Z"
    },
    {
     "file": "joke.mp4",
@@ -3708,7 +3709,7 @@
     "pozy_post_id": "6b36e5babd086d78811f1e41",
     "scheduled_for": "2027-01-02T18:30Z",
     "format": "character",
-    "note": "fried episode"
+    "note": "fried episode; draft mode (Voyage Voyage sound added in app)"
    }
   ]
  },
