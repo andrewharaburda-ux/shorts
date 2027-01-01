@@ -46,3 +46,9 @@ Don't post ball videos or fried videos unless Andrew says so.
 ## YouTube cleanup (Dec 29)
 All 59 old physics Shorts/videos on the YouTube channel were set to PRIVATE (not deleted) via Pozy updatePostMetadata, so the channel shows only fried videos. To restore one, set privacyStatus back to "public". Left public: Brenda (Q-egz1vNGpI), Wrong Class (cF5m5s2-rcI), the two old "fried" episodes (qE_ppmLWT34, QXlYaACrCfY), the bubbles history video (BR7Fadnqt1c). The user's 5 personal unlisted videos were not touched.
 - Fan idea (YouTube @Topgun327mav): you get in the wrong ski lift at Big Bear and end up running the lodge
+
+## TikTok sound rule (Jan 1, from Andrew)
+Every TikTok gets "Voyage Voyage" from the TikTok sound library, very quiet in the background.
+It is not in the commercial library the API can attach, so every TikTok post is scheduled with
+tiktokSettings.draft=true (goes to Andrew's TikTok drafts/inbox). Andrew adds the sound in the app,
+turns it way down, and posts. Never bake the song into the mp4.
