@@ -1986,9 +1986,10 @@
    "title": "You laughed at a joke you didn't hear. Now you have a comedy special \ud83d\udc80",
    "pozy_id": "6b36e5b8188d648e6180dbbb",
    "scheduled_for": "2027-01-02T00:00Z",
-   "uploaded": false,
+   "uploaded": true,
    "format": "character",
-   "note": "fried episode"
+   "note": "fried episode",
+   "youtube_id": "Ys_CEachAe8"
   }
  ],
  "playlists": {
